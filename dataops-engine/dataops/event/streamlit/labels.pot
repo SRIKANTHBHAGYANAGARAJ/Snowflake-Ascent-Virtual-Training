@@ -1,0 +1,100 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-06 09:06-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ob_workshop_configurator_app.py:43
+#, python-brace-format
+msgid "Configuration complete for {animal}."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:66
+msgid "Workshop Configurator :robot_face:"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:68
+msgid "Choose your language :globe_with_meridians:"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:78
+msgid "Your assigned learner name is:"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:81
+msgid ":x: Unable to detect assigned user learner name."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:85
+msgid "Enter your name:"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:88
+msgid "Enter your email:"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:91
+msgid "Submit"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:98
+msgid "The system has not been able to detect your assigned user learner name."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:100
+msgid "Please enter your name."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:102
+msgid "Please enter your email."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:104
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:109
+msgid "Generating notebooks...Please wait."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:111
+#, python-brace-format
+msgid "Thank you! {result}"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:116
+#, python-brace-format
+msgid ""
+"1. Ensure your role {animal}_LEARNER_RL is selected in the web UI (bottom "
+"left)."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:119
+msgid "2. Navigate to Projects > Workspaces in the main menu."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:121
+msgid "3. From the Workspaces drop down menu, select {animal}_LABS."
+msgstr ""
+
+#: ob_workshop_configurator_app.py:123
+msgid "4. Open **LAB 1** notebook by clicking its name to get started!"
+msgstr ""
+
+#: ob_workshop_configurator_app.py:127
+#, python-brace-format
+msgid "An unexpected error occurred: {e}"
+msgstr ""

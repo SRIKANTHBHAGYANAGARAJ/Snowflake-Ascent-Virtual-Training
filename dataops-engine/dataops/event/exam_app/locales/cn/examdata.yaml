@@ -1,0 +1,1118 @@
+exam:
+  passingPercent: 0.8
+  timeLimitMinutes: 60
+  maxAttempts: 3
+  questionBanks:
+    - id: 1.1
+      randomSelectCount: 2
+      items:
+
+        - id: 1.1.1
+          prompt: "什么是与 Snowflake 平台相关的基本概念？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake 是以 Hadoop 等大数据平台为基础构建的。" 
+            B: "Snowflake 可使用任何现有数据库技术，如 Amazon Redshift。" 
+            C: "Snowflake 基于 SQL 查询引擎而构建，原生支持本地部署。" 
+            D: "Snowflake 采用专为云计算设计的 SQL 查询引擎构建。" 
+
+
+
+        - id: 1.1.2
+          prompt: "Snowflake 平台有哪些特点？（选择两个选项）。"
+          multiselect: true
+          answer: "A E" 
+          choices: 
+            A: "无需提供和维护基础设施。" 
+            B: "Snowflake 负责确保所有数据的安全。" 
+            C: "Snowflake 可在本地私有基础设施上运行。" 
+            D: "Snowflake 支持列级安全，而不是行级安全。" 
+            E: "Snowflake 负责平台维护、管理和升级。" 
+
+
+        - id: 1.1.3
+          prompt: "Snowflake 数据存储的主要功能是什么？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "数据会自动加密。" 
+            B: "存储的数据未被压缩。" 
+            C: "Snowflake 会限制可存储的数据量。" 
+            D: "存储数据不会增加使用 Snowflake 的成本。" 
+
+
+
+        - id: 1.1.4
+          prompt: "Snowflake 架构中的“云服务层”创建了哪些内容？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "元数据" 
+            B: "控制面板" 
+            C: "微分区" 
+            D: "虚拟仓库" 
+
+
+
+        - id: 1.1.5
+          prompt: "在“查询处理”层中配置了哪个 Snowflake 参数？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "虚拟仓库的规模" 
+            B: "账户中可用的表类型" 
+            C: "最小和最大微分区限制" 
+            D: "无服务器计算的最小和最大限制" 
+
+    - id: 1.2
+      randomSelectCount: 2
+      items:
+
+        - id: 1.2.1
+          prompt: "哪些 Snowflake 功能或服务使用相同的界面来处理数据、执行可视化数据分析以及运行数据科学和数据工程工作流？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake 数据净室" 
+            B: "Snowflake CLI" 
+            C: "Snowflake 控制面板" 
+            D: "Snowflake 笔记本" 
+
+
+
+        - id: 1.2.2
+          prompt: "Snowflake 默认 Web 界面的名称是什么？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SnowSQL" 
+            B: "Snowflake CLI" 
+            C: "Snowpark" 
+            D: "Snowsight" 
+
+
+
+        - id: 1.2.3
+          prompt: "使用 Snowflake 界面时，关于计算机语言有哪些注意事项？（选择两个选项）。"
+          multiselect: true
+          answer: "D E" 
+          choices: 
+            A: "工作表只能以 SQL 编写。" 
+            B: "控制面板可以用 JavaScript 编写。" 
+            C: "数据库可以使用 Scala 处理查询。" 
+            D: "笔记本单元格可以用 SQL 编写。" 
+            E: "笔记本单元格可以用 Python 编写。" 
+
+
+        - id: 1.2.4
+          prompt: "在“Snowsight 架构详情”页面上可以执行什么任务？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "与不同账户共享架构。" 
+            B: "编辑架构指标。" 
+            C: "截断架构数据。" 
+            D: "更改架构名称。" 
+
+    - id: 1.3
+      randomSelectCount: 2
+      items:
+
+        - id: 1.3.1
+          prompt: "如何使用 Snowsight 识别以前执行的查询？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "查看“管理”菜单。" 
+            B: "审查“成本管理”指标。" 
+            C: "执行 EXPLAIN 命令。" 
+            D: "查看“查询历史记录”页面。" 
+
+
+
+        - id: 1.3.2
+          prompt: "如何使用 Snowsight 监控虚拟仓库的性能？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "使用 LOAD_HISTORY 视图。" 
+            B: "使用 QUERY_HISTORY 视图。" 
+            C: "使用 SHOW WAREHOUSES 命令。" 
+            D: "使用 DESCRIBE WAREHOUSE 命令。" 
+
+
+
+        - id: 1.3.3
+          prompt: "使用 Snowsight Monitoring 选项卡可以访问哪些信息？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "查询执行历史记录" 
+            B: "虚拟仓库使用指标" 
+            C: "数据库 Time Travel 快照 " 
+            D: "数据库架构变更历史记录" 
+
+
+
+        - id: 1.3.4
+          prompt: "在 Snowsight 中可以创建哪些类型的工作表？（选择两个选项）。"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "SQL" 
+            B: "Java" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+
+        - id: 1.3.5
+          prompt: "使用 Snowsight 数据库对象资源管理器可以对数据库执行哪些操作？（选择两个选项）。"
+          multiselect: true
+          answer: "B E" 
+          choices: 
+            A: "断开连接。" 
+            B: "对其进行重命名。" 
+            C: "将其加密。" 
+            D: "将其移动到所需位置。" 
+            E: "将其删除。" 
+
+
+        - id: 1.3.6
+          prompt: "在 Snowsight 查询历史记录中，每个查询的唯一标识属性是什么？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "查询 ID" 
+            B: "会话 ID" 
+            C: "账户 ID" 
+            D: "事务 ID" 
+
+    - id: 1.4
+      randomSelectCount: 3
+      items:
+
+        - id: 1.4.1
+          prompt: "在 Snowflake 笔记本的 SQL 查询中使用 Python 变量替换有什么好处？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "可以对数据进行加密。 " 
+            B: "可以提升查询性能。 " 
+            C: "允许动态生成查询。" 
+            D: "能够识别笔记本中丢失的软件包。 " 
+
+
+
+        - id: 1.4.2
+          prompt: "Snowflake 笔记本中有哪些单元格类型？（选择三个选项）。"
+          multiselect: true
+          answer: "A E F" 
+          choices: 
+            A: "SQL" 
+            B: "Scala" 
+            C: "Java" 
+            D: "R" 
+            E: "Python" 
+            F: "Markdown" 
+
+        - id: 1.4.3
+          prompt: "Snowflake 笔记本支持哪些编码语言？（选择两个选项）。"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "Java" 
+            B: "SQL" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+
+        - id: 1.4.4
+          prompt: "在 Snowflake 笔记本中的 SQL 单元中，使用什么语法才能使用名为 myvar 的 Python 字符串变量？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "myvar" 
+            B: "{{myvar}}" 
+            C: "$myvar" 
+            D: "\"myvar\"" 
+
+
+
+        - id: 1.4.5
+          prompt: "Snowflake 笔记本工具栏中的“开始”按钮有何作用？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "执行 SQL 语句。" 
+            B: "启动日志记录和跟踪信息的采集。" 
+            C: "开始自上而下逐个单元格执行笔记本。" 
+            D: "启动笔记本会话，并在准备就绪时将其标签设置为“活动”。" 
+
+
+
+        - id: 1.4.6
+          prompt: "Snowflake 笔记本中稳定的绿色单元格状态表示什么？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "虚拟仓库处于活动状态。" 
+            B: "单元格已被修改，但尚未运行。" 
+            C: "单元格在当前会话中运行无误。" 
+            D: "单元格在当前会话中运行时发生错误。" 
+
+
+
+        - id: 1.4.7
+          prompt: "什么是 Snowflake 笔记本中的“Markdown”单元格？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "包含旧数据的单元格" 
+            B: "嵌套在其他单元格中的单元格" 
+            C: "允许用户对单元格文本进行格式化的单元格" 
+            D: "包含多种计算机语言数据的单元格" 
+
+
+
+        - id: 1.4.8
+          prompt: "在另一个 Snowflake 笔记本单元格中，要引用之前已运行的名为 my_cell 的 SQL 单元格的结果，应使用什么代码？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "SELECT $my_cell;" 
+            B: "my_cell.to_df()" 
+            C: "my_df = my_cell" 
+
+
+    - id: 1.5
+      randomSelectCount: 3
+      items:
+
+        - id: 1.5.1
+          prompt: "Snowflake 中的架构有何特点？（选择两个选项）。"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "架构包含在数据库中。" 
+            B: "架构是不可变的对象。" 
+            C: "每个架构只适用于一个角色。 " 
+            D: "架构用于组织数据库对象。" 
+            E: "架构包含虚拟仓库。 " 
+
+
+        - id: 1.5.2
+          prompt: "建议使用哪种数据类型在 Snowflake 中存储大型文本字符串？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "OBJECT" 
+            B: "ARRAY" 
+            C: "VARCHAR" 
+            D: "BOOLEAN" 
+
+
+
+        - id: 1.5.3
+          prompt: "建议在 Snowflake 中使用哪种数据类型来存储 true 值或 false 值？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "BLOB" 
+            B: "INTEGER" 
+            C: "BOOLEAN" 
+            D: "NUMBER" 
+
+
+
+        - id: 1.5.4
+          prompt: "Snowflake 虚拟仓库的主要特点是什么？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "它可以永久存储数据。" 
+            B: "它可以管理账户角色。" 
+            C: "它可以提供计算资源。" 
+            D: "它可以加密数据。" 
+
+
+
+        - id: 1.5.5
+          prompt: "Snowflake 中用于存储数据的对象是什么？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "视图" 
+            B: "表" 
+            C: "存储过程" 
+            D: "虚拟仓库" 
+
+
+
+        - id: 1.5.6
+          prompt: "在 Snowflake 中，虚拟仓库有何作用？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "存储原始数据文件" 
+            B: "用作存储对象的容器" 
+            C: "用作存储架构的容器" 
+            D: "为查询提供计算资源" 
+
+
+
+        - id: 1.5.7
+          prompt: "哪些对象可以放入 Snowflake 架构中？（选择两个选项）。"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "表" 
+            B: "数据库" 
+            C: "虚拟仓库" 
+            D: "视图" 
+            E: "账户" 
+
+
+        - id: 1.5.8
+          prompt: "在 Snowflake 中，哪些数据类型被视为 VARCHAR？（选择两个选项）。"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "TEXT" 
+            B: "BINARY" 
+            C: "STRING" 
+            D: "VARIANT" 
+            E: "NUMERIC" 
+
+    - id: 2.1
+      randomSelectCount: 2
+      items:
+
+        - id: 2.1.1
+          prompt: "更改角色对用户在 Snowflake 中可以查看的对象有什么影响？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "用户可以查看 Snowflake 账户中的所有对象。" 
+            B: "用户仅可查看新角色拥有的对象。" 
+            C: "用户将无法访问其先前分配的数据库中的所有对象。 " 
+            D: "用户将能根据新角色的权限查看对象。" 
+
+
+
+        - id: 2.1.2
+          prompt: "在 Snowflake 中，SHOW GRANTS SQL 命令有何作用？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "列出账户中的所有用户" 
+            B: "列出账户中的所有角色" 
+            C: "列出授予用户的所有角色" 
+            D: "列出账户中的所有数据库" 
+
+
+
+        - id: 2.1.3
+          prompt: "在 Snowflake 中，SHOW USERS SQL 命令有何作用？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "列出系统中的所有用户" 
+            B: "列出授予用户的所有权限" 
+            C: "列出 Snowflake 账户中的所有角色" 
+            D: "列出 Snowflake 账户中授予用户的所有权限" 
+
+
+
+        - id: 2.1.4
+          prompt: "在 Snowflake 中为用户分配角色的目的是什么？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "控制用户可以查询的数据类型" 
+            B: "管理和执行对象权限" 
+            C: "优化查询执行计划" 
+            D: "定义用户任务" 
+
+
+
+        - id: 2.1.5
+          prompt: "为角色提供访问 Snowflake 对象权限的推荐方法是什么？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "授予角色权限。" 
+            B: "分配 PUBLIC 角色。" 
+            C: "将对象的所有权转移给角色。 " 
+            D: "克隆对象并向克隆对象授予角色权限。" 
+
+
+
+        - id: 2.1.6
+          prompt: "在 Snowflake 中，哪个角色是系统定义的角色？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "DATA_ENGINEER" 
+            B: "SNOWFLAKE_ADMIN" 
+            C: "SNOWFLAKE_DBA" 
+            D: "USERADMIN" 
+
+    - id: 2.2
+      randomSelectCount: 2
+      items:
+
+        - id: 2.2.1
+          prompt: "在 Snowflake 中，哪个 SQL 关键字用于限制查询返回的行数？（选择两个选项）。"
+          multiselect: true
+          answer: "B C" 
+          choices: 
+            A: "ROW_NUMBER" 
+            B: "TOP" 
+            C: "LIMIT" 
+            D: "GET" 
+            E: "SELECT" 
+
+
+        - id: 2.2.2
+          prompt: "在 Snowflake 中使用 SELECT * SQL 语句有何作用？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "从表中选择所有行" 
+            B: "从表中选择所有列" 
+            C: "选择数据库中的所有查询" 
+            D: "从表中选择前 10 列" 
+
+
+
+        - id: 2.2.3
+          prompt: "使用什么 SQL 命令可以列出名为 my_table 的指定暂存区的内容？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "LIST @my_table;" 
+            B: "LIST @%my_table;" 
+            C: "LIST @~my_table;" 
+            D: "LIST %my_table;" 
+
+
+
+        - id: 2.2.4
+          prompt: "在 Snowflake 中，USE SCHEMA 命令有何作用？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "在数据库中创建新架构" 
+            B: "为会话设置当前架构" 
+            C: "获取现有架构的所有权" 
+            D: "在会话中修改架构结构" 
+
+
+
+        - id: 2.2.5
+          prompt: "当用户运行该命令时，会返回什么结果？\n\n```sql\nSELECT count FROM my_table\nLIMIT 10;\n```"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "count 列中最低的 10 个值。" 
+            B: "count 列中最高的 10 个值。" 
+            C: "count 列中 10 个值的非确定性集合。" 
+            D: "count 列中小于或等于 10 的所有值。" 
+
+    - id: 3.1
+      randomSelectCount: 3
+      items:
+
+        - id: 3.1.1
+          prompt: "在 Snowflake 中，暂存区有何作用？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "在将数据载入表前存储文件" 
+            B: "记录和存储查询性能指标" 
+            C: "永久存储文件" 
+            D: "存储查询历史记录" 
+
+
+
+        - id: 3.1.2
+          prompt: "在 Snowflake 中，以下这条 SQL 命令有何作用？\n\n```sql\nCOPY INTO table_name FROM @stage_name\n FILE_FORMAT = (FORMAT_NAME = 'csv_format');\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "将暂存区中数据的文件格式更改为 CSV 文件格式，并将数据插入表中。" 
+            B: "从暂存区中提取 CSV 表数据，并将数据插入新表中。 " 
+            C: "导入 CSV 表数据并将数据插入暂存区。 " 
+            D: "从 CSV 文件加载数据并将数据插入表中。" 
+
+
+
+        - id: 3.1.3
+          prompt: "COPY INTO SQL 命令有何作用？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "将一个表中的数据复制到另一个表中" 
+            B: "将数据从暂存区载入表中" 
+            C: "复制暂存区中的所有文件 " 
+            D: "将数据复制到虚拟仓库" 
+
+
+
+        - id: 3.1.4
+          prompt: "在 COPY INTO SQL 命令中设置 FILES 参数有何作用？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "指定目标表" 
+            B: "指定暂存区位置" 
+            C: "指定要加载的文件" 
+            D: "指定要加载文件的格式" 
+
+
+
+        - id: 3.1.5
+          prompt: "将半结构化数据加载到 Snowflake 表中的推荐最佳实践是什么？（选择两个选项）。 "
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "使用 VARIANT 数据类型。" 
+            B: "使用 VARCHAR 数据类型。" 
+            C: "在加载数据之前将其扁平化。" 
+            D: "使用 COPY INTO 命令。" 
+            E: "使用 PUT 命令。" 
+
+
+        - id: 3.1.6
+          prompt: "Snowflake 支持哪些半结构化数据格式？（选择三个选项）。"
+          multiselect: true
+          answer: "A B E" 
+          choices: 
+            A: "Avro" 
+            B: "JSON" 
+            C: "HTML" 
+            D: "YAML" 
+            E: "ORC" 
+            F: "VCF" 
+
+        - id: 3.1.7
+          prompt: "Snowflake 将半结构化数据存储在哪种数据类型的列中？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "TEXT" 
+            B: "STRING" 
+            C: "VARCHAR" 
+            D: "VARIANT" 
+
+
+
+        - id: 3.1.8
+          prompt: "请看下面这条 SQL 命令：\n\n```sql\nSELECT\n   weather:station.element\nFROM\n   weather_data;\n```\n\n从中选择数据的列名是什么？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "weather" 
+            B: "station" 
+            C: "element" 
+            D: "weather_data" 
+
+
+
+        - id: 3.1.9
+          prompt: "执行 FLATTEN 表函数时会返回哪一列？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "LEVEL" 
+            B: "VALUE" 
+            C: "ROWNUM" 
+            D: "OUTPUT" 
+
+
+
+        - id: 3.1.10
+          prompt: "在 Snowflake 中，LIST 命令有何作用？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "列出给定暂存区中的所有文件。" 
+            B: "列出特定架构中的所有表。" 
+            C: "列出分配给某一角色的所有用户。" 
+            D: "列出授予特定对象的所有权限。" 
+
+
+
+        - id: 3.1.11
+          prompt: "Snowflake 中的半结构化数据与结构化数据有何不同？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "结构化数据在加载时会自动压缩，而半结构化数据则不会。" 
+            B: "结构化数据在加载到 Snowflake 时存储为列，而半结构化数据则不是。" 
+            C: "结构化数据有固定架构，而半结构化数据则可能包含嵌套信息的层次结构。" 
+            D: "结构化数据表创建后可以更改，但半结构化数据表必须重新创建才能更改。" 
+
+
+
+        - id: 3.1.12
+          prompt: "Snowflake 暂存区有何特点？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "一个暂存区只能将数据加载到一个表中。 " 
+            B: "暂存区是 Snowflake 可以访问的云存储位置。" 
+            C: "每个命名空间 (database.schema) 中只能有一个暂存区。" 
+            D: "默认情况下，暂存区只能由已分配 ACCOUNTADMIN 角色的用户创建。" 
+
+    - id: 3.2
+      randomSelectCount: 1
+      items:
+
+        - id: 3.2.1
+          prompt: "启用 Snowflake 虚拟仓库的自动挂起功能会产生什么影响？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "仓库成本将逐月趋于稳定。" 
+            B: "仓库将在指定的闲置时间后删除。" 
+            C: "仓库将在规定的闲置时间后停止运行，从而降低成本。" 
+            D: "仓库大小会自动调整，从而提高查询性能。" 
+
+
+
+        - id: 3.2.2
+          prompt: "将虚拟仓库的规模从“中型”改为“大型”指的是哪种类型的仓库调整？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "纵向缩容" 
+            B: "纵向扩容" 
+            C: "横向缩容" 
+            D: "横向扩容" 
+
+    - id: 3.3
+      randomSelectCount: 3
+      items:
+
+        - id: 3.3.1
+          prompt: "哪条 SQL 语句可用于创建表格？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "CREATE TABLE table_name (column1 NULL, column2 NULL);" 
+            B: "CREATE TABLE table_name (column1 INT, column2 VARCHAR);" 
+            C: "CREATE TABLE table_name (column1 FORMAT, column2 FORMAT);" 
+            D: "CREATE TABLE table_name (INT column1, VARCHAR column2);" 
+
+
+
+        - id: 3.3.2
+          prompt: "在 Snowflake 中，ALTER TABLE SQL 命令有何作用？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "在现有表中插入新行。" 
+            B: "删除标准的 Snowflake 表。" 
+            C: "同步表元数据。" 
+            D: "修改现有表的结构。" 
+
+
+
+        - id: 3.3.3
+          prompt: "在 Snowflake 中执行这条 SQL 命令会产生哪些影响？\n\n```sql\nCOPY INTO table_2 FROM @stage_25;\n```"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "将数据从 stage_25 加载到 table_2。" 
+            B: "将数据从 table_2 导出至 stage_25。" 
+            C: "创建一个名为 table_2 的表，其中包含来自 stage_25 的数据。" 
+            D: "克隆 stage_25 中的数据，并将数据加载到 table_2 中。 " 
+
+
+
+        - id: 3.3.4
+          prompt: "在 Snowflake 中，SHOW FILE FORMATS SQL 命令有何作用？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "创建 Snowflake 当前支持的所有文件格式列表。" 
+            B: "列出数据库中包含给定文件格式数据的所有文件。" 
+            C: "获取有关如何使用不同文件格式的信息。 " 
+            D: "列出当前选择的架构中的文件格式。" 
+
+
+
+        - id: 3.3.5
+          prompt: "表在 Snowflake 中位于何处？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "暂存区" 
+            B: "架构" 
+            C: "文件格式" 
+            D: "虚拟仓库" 
+
+
+
+        - id: 3.3.6
+          prompt: "用户如何通过 Snowflake UI 查找他们有权限访问的表？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "在“文件”选项卡菜单下" 
+            B: "在“数据库”对象浏览器下" 
+            C: "在“包”选项卡菜单下" 
+            D: "在指定表名的帮助查询中" 
+
+
+
+        - id: 3.3.7
+          prompt: "在 Snowsight 中预览表时可以获得哪些信息？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "表定义" 
+            B: "表的前 100 行" 
+            C: "表的实体关系 (ER) 图" 
+            D: "存储表的虚拟仓库的名称" 
+
+
+
+        - id: 3.3.8
+          prompt: "这条 SQL 命令在 Snowflake 中有何作用？\n\n```sql\nINSERT INTO ROOT_DEPTH (ROOT_DEPTH_ID, RANGE_MIN, RANGE_MAX)\n VALUES (4,60,75);\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "限制表中数据行的深度。 " 
+            B: "将两个表中的行合并为一个表。 " 
+            C: "选择要插入表的数据。 " 
+            D: "向表中添加行。" 
+
+
+
+        - id: 3.3.9
+          prompt: "使用 Snowsight 数据加载界面有什么好处？（选择两个选项）。"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "它将尝试检测数据类型。" 
+            B: "它允许用户将文件行合并到表记录中。" 
+            C: "它允许用户优化将数据加载到表中的过程。" 
+            D: "它允许用户将支持文件的记录插入表中。" 
+            E: "它创建了永久性的文件格式，今后可用于加载数据。 " 
+
+
+        - id: 3.3.10
+          prompt: "使用 COPY INTO 命令将数据载入表时，默认的错误处理设置是什么？ "
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "ABORT_STATEMENT" 
+            B: "CONTINUE" 
+            C: "SKIP_FILE" 
+            D: "VALIDATE" 
+
+
+
+        - id: 3.3.11
+          prompt: "使用 COPY INTO SQL 命令将结构化数据加载到 Snowflake 中需要哪些对象？（选择三个选项）。"
+          multiselect: true
+          answer: "A B F" 
+          choices: 
+            A: "表" 
+            B: "暂存区" 
+            C: "视图" 
+            D: "数据共享" 
+            E: "微分区" 
+            F: "虚拟仓库" 
+
+    - id: 3.4
+      randomSelectCount: 1
+      items:
+
+        - id: 3.4.1
+          prompt: "Snowflake 支持哪些文件类型加载非结构化数据？（选择两个选项）。"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "PDF" 
+            B: "CSV" 
+            C: "DOCX" 
+            D: "JSON" 
+            E: "Avro" 
+
+
+        - id: 3.4.2
+          prompt: "什么是非结构化数据？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "无法适应预定义数据模型或架构的信息。" 
+            B: "包含特定数据类型的元素或键值对的数据。" 
+            C: "可嵌套到更简单的对象或数组中，或按层次结构组织的数据。" 
+            D: "包含标记或其他标签的数据，可用于对数据中的信息进行分类。" 
+
+
+
+        - id: 3.4.3
+          prompt: "在 Snowflake 中，哪种数据格式被视为非结构化工作负载？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "包含竖线分隔数据的 CSV 数据" 
+            B: "具有三级嵌套的 JSON 数据" 
+            C: "采用快速压缩的 PARQUET 数据" 
+            D: "包含发票金额的 PDF 数据" 
+
+
+
+        - id: 3.4.4
+          prompt: "Snowflake 中的非结构化数据存储在何处？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "存储在 external tables" 
+            B: "存储在云服务层中" 
+            C: "存储在内部或外部暂存区" 
+            D: "存储在只有一个 VARCHAR 列的表中" 
+
+    - id: 3.5
+      randomSelectCount: 3
+      items:
+
+        - id: 3.5.1
+          prompt: "在 Snowflake 中使用 PARSE_DOCUMENT 函数的主要目的是什么？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "解析 JSON 数据" 
+            B: "从 PDF 文件中提取文本" 
+            C: "识别文本中的任何个人身份信息 (PII) " 
+            D: "确定哪些数据将受益于目录表的使用" 
+
+
+
+        - id: 3.5.2
+          prompt: "AI_COMPLETE Snowflake Cortex 大型语言模型 (LLM) 函数有何作用？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "关闭正在运行的 Cortex 会话" 
+            B: "自动生成文本响应 " 
+            C: "最终确定和验证用于运行 Cortex 大型语言模型 (LLM) 的代码" 
+            D: "查看文本，找出会减慢大型语言模型 (LLM) 功能的变量" 
+
+
+
+        - id: 3.5.3
+          prompt: "AI_CLASSIFY Snowflake Cortex 大型语言模型 (LLM) 函数有何作用？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "根据预定义标签对数据进行分类" 
+            B: "从文档中提取文本" 
+            C: "返回情感评分" 
+            D: "生成文本补全" 
+
+
+
+        - id: 3.5.4
+          prompt: "使用 Snowflake Cortex AI 可以执行哪些任务？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "存储复杂数据。" 
+            B: "可视化非结构化数据。" 
+            C: "优化长时间运行的查询。" 
+            D: "从非结构化数据中提取文本。" 
+
+
+
+        - id: 3.5.5
+          prompt: "使用 Snowflake Cortex AI 可以执行哪些任务？（选择两个选项）。"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "提高数据安全性。" 
+            B: "提取文本并进行分类。" 
+            C: "加载半结构化数据。 " 
+            D: "简化非结构化数据工作流。" 
+            E: "通过 Snowflake Marketplace 共享数据。" 
+
+
+        - id: 3.5.6
+          prompt: "在 Snowflake Cortex 大型语言模型 (LLM) 中使用 AI_TRANSLATE 函数的主要目的是什么？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "将给定的输入文本从一种语言概括成另一种语言。" 
+            B: "分析输入文本的情感，并以指定语言提供分析结果。" 
+            C: "将给定的输入文本从一种支持的语言转换成另一种语言。" 
+            D: "提取输入文本中的选定词语，并将词语从一种支持的语言转换为另一种语言。" 
+
+
+
+        - id: 3.5.7
+          prompt: "哪个 Snowflake Cortex 大型语言模型 (LLM) 函数允许用户指定使用哪个模型？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SUMMARIZE" 
+            B: "AI_SENTIMENT" 
+            C: "AI_TRANSLATE" 
+            D: "AI_COMPLETE" 
+
+    - id: 4.1
+      randomSelectCount: 2
+      items:
+
+        - id: 4.1.1
+          prompt: "默认的 Time Travel 数据保留期是多久？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "1 天" 
+            B: "7 天" 
+            C: "45 天" 
+            D: "90 天" 
+
+
+
+        - id: 4.1.2
+          prompt: "使用 Time Travel 可以完成哪些任务？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "撤销删除之前通过数据共享提供的表。" 
+            B: "恢复和查询最近删除或更新的数据。" 
+            C: "取消删除先前被删除的用户，并恢复该用户的所有数据。" 
+            D: "监控过去 90 天内在虚拟仓库上运行的查询。" 
+
+
+
+        - id: 4.1.3
+          prompt: "什么参数可用于定义 Time Travel 访问表的时长？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "DATA_RETENTION_TIME_IN_DAYS" 
+            B: "DATE_OUTPUT_FORMAT" 
+            C: "USE_CACHED_RESULT" 
+            D: "TIMEZONE" 
+
+
+
+        - id: 4.1.4
+          prompt: "哪种类型的 Snowflake 表能提供最高级别的数据保护？ "
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "永久表        " 
+            B: "瞬态表    " 
+            C: "目录表" 
+            D: "临时表" 
+
+
+
+        - id: 4.1.5
+          prompt: "Time Travel 有何作用？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "允许用户访问历史数据" 
+            B: "自动管理时间戳数据类型" 
+            C: "便于将历史数据加载到 Snowflake 中" 
+            D: "确保用户数据可随时恢复" 
+
+    - id: 4.2
+      randomSelectCount: 1
+      items:
+
+        - id: 4.2.1
+          prompt: "Snowflake 如何支持用户安全共享数据？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake 允许用户复制数据并与使用者共享。" 
+            B: "Snowflake 允许用户对数据进行加密，以便与使用者共享。" 
+            C: "Snowflake 为数据使用者提供了访问外部文件库的场所。" 
+            D: "Snowflake 为数据提供者和数据使用者之间安全共享数据提供了一个场所。" 
+
+
+
+        - id: 4.2.2
+          prompt: "数据使用者使用 Snowflake Marketplace 的主要好处是什么？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "数据使用者可以使用公共互联网访问和输出共享数据。 " 
+            B: "数据使用者可以更新从另一个 Snowflake 账户共享的表。" 
+            C: "数据使用者可以从没有 Snowflake 账户的提供商处购买和访问数据。" 
+            D: "当数据提供者对数据进行更改时，数据使用者可使用共享数据。" 
+
+
+
+        - id: 4.2.3
+          prompt: "使用 Snowflake Marketplace 时需要注意哪些事项？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "对于每个账户而言，Marketplace 提供商可免费共享最多 1 PB 的数据。 " 
+            B: "通过 Marketplace 共享的数据如有更改，数据使用者可立即访问这些变更。" 
+            C: "每个 Marketplace 使用者账户最多可使用 100 个数据产品。 " 
+            D: "Snowflake 数据使用者账户中的表比通过 Marketplace 共享的表更具性能优势。" 
+
+
+
+        - id: 4.2.4
+          prompt: "在 Snowflake Marketplace 中搜索数据产品时可以使用什么筛选器？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "大小" 
+            B: "价格" 
+            C: "性能" 
+            D: "兼容性" 
+
+
+
+        - id: 4.2.5
+          prompt: "与其他 Snowflake 账户共享数据的 Snowflake 账户持有人的名称是什么？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "数据读取者" 
+            B: "数据提供者" 
+            C: "数据使用者" 
+            D: "数据管理者" 
+
+
+
+        - id: 4.2.6
+          prompt: "通过 Snowflake Marketplace 共享数据的查询性能与通过数据交换共享数据的查询性能相比如何？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "查询 Snowflake Marketplace 中共享的数据，比查询数据交换中共享的数据性能高得多。" 
+            B: "与数据交换中共享数据的查询性能相比，Snowflake Marketplace 中共享数据的查询性能没有差异。" 
+            C: "查询 Snowflake Marketplace 中共享的数据要比查询数据交换中共享的数据稍慢。 " 
+            D: "查询数据交换中共享的数据的性能是查询 Snowflake Marketplace 中共享的数据的两倍。" 
+
+
+
+        - id: 4.2.7
+          prompt: "什么是共享？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "只能通过读者账户访问的 Snowflake 对象。 " 
+            B: "一个 Snowflake 对象，保存共享数据库所需的全部信息。" 
+            C: "一个 Snowflake 对象，包含将数据复制到辅助账户所需的所有信息。" 
+            D: "一个 Snowflake 对象，用于保存已在 Snowflake 外部共享的表数据的指标。" 
+
+
+

@@ -1,0 +1,17 @@
+Add Share Account:
+  extends:
+    - .agent_tag
+  stage: "Attendee Account Setup"
+  needs:
+    - DCM Deploy
+  image: $DATAOPS_SNOWFLAKE_RUNNER_IMAGE
+  script:
+    - if [ ! -f ~/.ssh/snowflake-key-pair ]; then mkdir -p ~/.ssh && printf '%s\n' "$DATAOPS_SNOWFLAKE_KEY_PAIR" > ~/.ssh/snowflake-key-pair && chmod 600 ~/.ssh/snowflake-key-pair; fi
+    - if [ ! -f ~/.ssh/share-add-account-admin-key-pair ]; then mkdir -p ~/.ssh && printf '%s\n' "$EDU_DX_EXCHANGE_KEY_PAIR" > ~/.ssh/share-add-account-admin-key-pair && chmod 600 ~/.ssh/share-add-account-admin-key-pair; fi
+    - _COMPUTED_VARS_ROW=$(snowsql -a $DATAOPS_SNOWFLAKE_ACCOUNT -u $DATAOPS_SNOWFLAKE_USER --private-key-path ~/.ssh/snowflake-key-pair -o header=false -o timing=false -o friendly=false -o output_format=csv -q "select current_organization_name(), current_account_name();")
+    - ORG_NAME=$(echo "$_COMPUTED_VARS_ROW" | cut -d',' -f1 | tr -d '"')
+    - echo "DEBUG ORG_NAME=$ORG_NAME"
+    - ACCOUNT_NAME=$(echo "$_COMPUTED_VARS_ROW" | cut -d',' -f2 | tr -d '"')
+    - echo "DEBUG ACCOUNT_NAME=$ACCOUNT_NAME"
+    - snowsql -a $SHARE_ADMIN_ACCT -u $DX_ADMIN_USER --private-key-path ~/.ssh/share-add-account-admin-key-pair -o exit_on_error=true -f $CI_PROJECT_DIR/dataops/event/share_add_account.sql -D orgName=$ORG_NAME -D accountName=$ACCOUNT_NAME
+  icon: ${SNOWFLAKE_ICON}

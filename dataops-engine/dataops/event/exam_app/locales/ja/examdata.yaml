@@ -1,0 +1,1119 @@
+exam:
+  passingPercent: 0.8
+  timeLimitMinutes: 60
+  maxAttempts: 3
+  questionBanks:
+    - id: 1.1
+      randomSelectCount: 2
+      items:
+
+        - id: 1.1.1
+          prompt: "Snowflakeプラットフォームの基本的な概念は何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflakeは大規模なデータプラットフォームとして、Hadoopなどに構築されています。" 
+            B: "SnowflakeはAmazon Redshiftなどの既存のデータベーステクノロジーを使用して構築されています。" 
+            C: "Snowflakeはオンプレミスの使用に最適に設計されたSQLクエリエンジンとして構築されています。" 
+            D: "Snowflakeはクラウド用に設計されたSQLクエリエンジンとして構築されています。" 
+
+
+
+        - id: 1.1.2
+          prompt: "Snowflakeプラットフォームの特徴は何ですか？（2つ選択）"
+          multiselect: true
+          answer: "A E" 
+          choices: 
+            A: "構築および維持するインフラストラクチャーはありません。" 
+            B: "Snowflakeはすべてのデータのセキュリティについて責任を持っています。" 
+            C: "Snowflakeをプライベートのインフラストラクチャーであるオンプレミスで実行できます。" 
+            D: "Snowflakeは列レベルのセキュリティをサポートし、行レベルのセキュリティはサポートしません。" 
+            E: "Snowflakeはプラットフォームのメンテナンス、管理、アップグレードを実施します。" 
+
+
+        - id: 1.1.3
+          prompt: "Snowflakeデータストレージの主要な機能は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "データは自動的に暗号化される。" 
+            B: "保存されているデータは圧縮されていない。" 
+            C: "Snowflakeのデータ保存量には制限がある。" 
+            D: "データの保存量はSnowflakeの使用コストに影響しない。" 
+
+
+
+        - id: 1.1.4
+          prompt: "Snowflakeアーキテクチャにおいて、クラウドサービスレイヤーに作成されているのは何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "メタデータ" 
+            B: "ダッシュボード" 
+            C: "マイクロパーティション" 
+            D: "仮想ウェアハウス" 
+
+
+
+        - id: 1.1.5
+          prompt: "クエリ処理レイヤーで設定されているSnowflakeパラメータは何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "仮想ウェアハウスのサイズ" 
+            B: "アカウント内にある利用可能なテーブルの種類" 
+            C: "マイクロパーティションの最大値と最小値に関する制限" 
+            D: "サーバレスコンピューティングの最小と最大に関する制限" 
+
+
+    - id: 1.2
+      randomSelectCount: 2
+      items:
+
+        - id: 1.2.1
+          prompt: "Snowflakeのどの機能またはどのサービスが同じインターフェースを使用して、データ処理、ビジュアルデータ分析の実施、データサイエンスとデータエンジニアリングのワークフローを実行するのですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake データクリーンルーム" 
+            B: "Snowflake CLI" 
+            C: "Snowflake ダッシュボード" 
+            D: "Snowflake ノートブック" 
+
+
+
+        - id: 1.2.2
+          prompt: "Snowflakeのデフォルトのウェブベースのインターフェースの名前は何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SnowSQL" 
+            B: "Snowflake CLI" 
+            C: "Snowpark" 
+            D: "Snowsight" 
+
+
+
+        - id: 1.2.3
+          prompt: "Snowflakeインターフェースの使用に関して、コンピューター言語に対する考慮事項はどれですか？（2つ選択）"
+          multiselect: true
+          answer: "D E" 
+          choices: 
+            A: "ワークシートはSQLのみ記載できる。" 
+            B: "ダッシュボードはJavaScriptで記載できる。" 
+            C: "データベースはScalaを使用してクエリを処理することができる。" 
+            D: "ノートブックのセルはSQLで記載できる。" 
+            E: "ノートブックのセルはPythonで記載できる。" 
+
+
+        - id: 1.2.4
+          prompt: "Snowsightスキーマ詳細ページで実行できるタスクは何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "異なるアカウントにスキーマを共有する。" 
+            B: "スキーマメトリックを編集する。" 
+            C: "スキーマデータを切り捨てる。" 
+            D: "スキーマ名を変更する。" 
+
+
+    - id: 1.3
+      randomSelectCount: 2
+      items:
+        - id: 1.3.1
+          prompt: "Snowsightを使用して、以前に実行されたクエリをどのように確認できますか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "管理メニューを確認する。" 
+            B: "コスト管理メトリックを確認する。" 
+            C: "EXPLAINコマンドを実行する。" 
+            D: "クエリ履歴ページを確認する。" 
+
+
+
+        - id: 1.3.2
+          prompt: "Snowsightを使用して、どのように仮想ウェアハウスのパフォーマンスをモニターするでしょうか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "LOAD_HISTORYビューを使用する。" 
+            B: "QUERY_HISTORYビューを使用する。" 
+            C: "SHOW WAREHOUSESコマンドを使用する。" 
+            D: "DESCRIBE WAREHOUSEコマンドを使用する。" 
+
+
+
+        - id: 1.3.3
+          prompt: "Snowsightモニタリングタブを使用してアクセスできるのは何の情報ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "クエリ実行履歴" 
+            B: "仮想ウェアハウスの使用メトリック" 
+            C: "データベースのTime Travel スナップショット" 
+            D: "データベーススキーマの変更履歴" 
+
+
+
+        - id: 1.3.4
+          prompt: "Snowsightで作成できるワークシートの種類はどれですか？（2つ選択）"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "SQL" 
+            B: "Java" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+
+        - id: 1.3.5
+          prompt: "データベースに対してSnowsightデータベースオブジェクトエクスプローラーで実行できる操作は何ですか？（2つ選択）"
+          multiselect: true
+          answer: "B E" 
+          choices: 
+            A: "切断する。" 
+            B: "名前を変更する。" 
+            C: "暗号化する。" 
+            D: "移動する。" 
+            E: "削除する。" 
+
+
+        - id: 1.3.6
+          prompt: "Snowsightクエリ履歴で、各クエリを一意に識別する属性は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "クエリID" 
+            B: "セッションID" 
+            C: "アカウントID" 
+            D: "トランザクションID" 
+
+    - id: 1.4
+      randomSelectCount: 3
+      items:
+
+        - id: 1.4.1
+          prompt: "Python変数代入を使用するSnowflakeノートブックのSQLクエリには、どのようなメリットはありますか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "データを暗号化する。" 
+            B: "クエリのパフォーマンスを改善する。" 
+            C: "動的クエリの生成に対応する。" 
+            D: "ノートブックからの欠落するパッケージを確認する。" 
+
+
+
+        - id: 1.4.2
+          prompt: "Snowflakeノートブックで使用できるセルの種類はどれですか？（3つ選択）"
+          multiselect: true
+          answer: "A E F" 
+          choices: 
+            A: "SQL" 
+            B: "Scala" 
+            C: "Java" 
+            D: "R" 
+            E: "Python" 
+            F: "Markdown" 
+
+        - id: 1.4.3
+          prompt: "Snowflake ノートブックでサポートされているコーディング言語はどれですか？（2つ選択）"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "Java" 
+            B: "SQL" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+
+        - id: 1.4.4
+          prompt: "Pythonの文字列変数myvarをSnowflakeノートブックのSQLセルで使用するには、どの構文を使用する必要がありますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "myvar" 
+            B: "{{myvar}}" 
+            C: "$myvar" 
+            D: "\"myvar\"" 
+
+
+
+        - id: 1.4.5
+          prompt: "Snowflakeノートブックのツールバーの開始ボタンの目的は何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SQL文を実行する。" 
+            B: "ログとトレース情報のキャプチャを開始する。" 
+            C: "ノートブックのトップダウンのセル別の実行を開始する。" 
+            D: "ノートブックのセッションを開始し、準備ができるとラベルがアクティブに設定される。" 
+
+
+
+        - id: 1.4.6
+          prompt: "Snowflakeノートブックで、固定の緑色のセルの状態は何を意味していますか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "仮想ウェアハウスが有効になっている。" 
+            B: "セルが変更されたが、実行されていない。" 
+            C: "現在のセッションでセルがエラーなしに実行された。" 
+            D: "現在のセッションでセルが実行され、エラーが発生した。" 
+
+
+
+        - id: 1.4.7
+          prompt: "SnowflakeノートブックのMarkdownセルは何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "古いデータを持つセル" 
+            B: "他のセルと入れ子になっているセル" 
+            C: "ユーザーがセルテキストをフォーマットできるセル" 
+            D: "複数のコンピューター言語のデータを持つセル" 
+
+
+
+        - id: 1.4.8
+          prompt: "他のSnowflakeノートブックセルで実行されたSQLセル（my_cell）の結果を参照するコードはどれですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "SELECT $my_cell;" 
+            B: "my_cell.to_df()" 
+            C: "my_df = my_cell" 
+
+
+    - id: 1.5
+      randomSelectCount: 3
+      items:
+
+        - id: 1.5.1
+          prompt: "Snowflakeのスキーマの特徴は何ですか？（2つ選択）"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "スキーマはデータベースに格納されています。" 
+            B: "スキーマは不変なオブジェクトです。" 
+            C: "各スキーマは1つのロールに対してのみ使用可能です。" 
+            D: "スキーマは、データベースのオブジェクトを整理するために使用される。" 
+            E: "スキーマには、仮想ウェアハウスが含まれています。" 
+
+
+        - id: 1.5.2
+          prompt: "Snowflakeで大きな文字列を格納するときに推奨されるデータ型は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "OBJECT" 
+            B: "ARRAY" 
+            C: "VARCHAR" 
+            D: "BOOLEAN" 
+
+            F: "Markdown" 
+
+        - id: 1.5.3
+          prompt: "Snowflakeでtrueまたはfalseの値を格納するのに推奨されるデータタイプはどれですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "BLOB" 
+            B: "INTEGER" 
+            C: "BOOLEAN" 
+            D: "NUMBER" 
+
+
+
+        - id: 1.5.4
+          prompt: "Snowflakeの仮想ウェアハウスの特徴は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "データを永続的に保存する。" 
+            B: "アカウントロールを管理する。" 
+            C: "コンピューティングリソースを提供する。" 
+            D: "データを暗号化する。" 
+
+
+
+        - id: 1.5.5
+          prompt: "どのSnowflakeオブジェクトにデータが格納されていますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "ビュー" 
+            B: "テーブル" 
+            C: "ストアドプロシージャ" 
+            D: "仮想ウェアハウス" 
+
+
+
+        - id: 1.5.6
+          prompt: "Snowflakeにおいて、仮想ウェアハウスの目的は何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "生データファイルを保存する" 
+            B: "オブジェクトを格納するコンテナとして機能する" 
+            C: "スキーマを格納するコンテナとして機能する" 
+            D: "クエリに対して、コンピューティングリソースを提供する" 
+
+
+
+        - id: 1.5.7
+          prompt: "Snowflakeスキーマに入れることができるオブジェクトはどれですか？（2つ選択）"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "テーブル" 
+            B: "データベース" 
+            C: "仮想ウェアハウス" 
+            D: "ビュー" 
+            E: "アカウント" 
+
+
+        - id: 1.5.8
+          prompt: "Snowflakeでは、どのデータ型がVARCHARとして考えられますか？（2つ選択）"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "TEXT" 
+            B: "BINARY" 
+            C: "STRING" 
+            D: "VARIANT" 
+            E: "NUMERIC" 
+
+    - id: 2.1
+      randomSelectCount: 2
+      items:
+
+        - id: 2.1.1
+          prompt: "ユーザーのロールを変更すると、Snowflakeでユーザーが確認できるオブジェクトはどのように変更されますか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "ユーザーはSnowflakeアカウント内のすべてのオブジェクトを確認できる。" 
+            B: "ユーザーは新しいロールが所有するオブジェクトのみを確認できる。" 
+            C: "ユーザーは前に割り当てられたデータベースのすべてのオブジェクトに対するアクセスを失う。" 
+            D: "ユーザーは新しいロールの権限に基づいてオブジェクトを確認できる。" 
+
+
+
+        - id: 2.1.2
+          prompt: "SnowflakeのSHOW GRANTS SQLコマンドの目的は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "アカウント内のすべてのユーザーを一覧表示する" 
+            B: "アカウント内のすべてのロールを一覧表示する" 
+            C: "ユーザーに割り当てられているすべてのロールを一覧表示する" 
+            D: "アカウント内のすべてのデータベースを一覧表示する" 
+
+
+
+        - id: 2.1.3
+          prompt: "Snowflakeで使用されるSHOW USERS SQLコマンドは何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "システム内のすべてのユーザーを一覧表示する" 
+            B: "ユーザーに付与されたすべての権限を一覧表示する" 
+            C: "Snowflakeアカウントのすべてのロールを一覧表示する" 
+            D: "Snowflakeアカウント内のユーザーに付与されたすべての権限を一覧表示する" 
+
+
+
+        - id: 2.1.4
+          prompt: "Snowflakeのユーザーにロールを割り当てるのは何の目的ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "ユーザーがクエリできるデータタイプを制御する" 
+            B: "オブジェクトの管理と権限の制御を行う" 
+            C: "クエリ実行計画を最適化する" 
+            D: "ユーザータスクを定義する" 
+
+
+
+        - id: 2.1.5
+          prompt: "Snowflakeのオブジェクトにアクセスするロールを提供する推奨方法は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "ロールに権限を付与する。" 
+            B: "PUBLICロールを割り当てる。" 
+            C: "オブジェクトの所有権をロールに移行する。" 
+            D: "オブジェクトのクローンを作成し、クローンされたオブジェクトへの権限をロールに付与する。" 
+
+
+
+        - id: 2.1.6
+          prompt: "Snowflakeでシステム定義されたロールはどのロールですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "DATA_ENGINEER" 
+            B: "SNOWFLAKE_ADMIN" 
+            C: "SNOWFLAKE_DBA" 
+            D: "USERADMIN" 
+
+    - id: 2.2
+      randomSelectCount: 2
+      items:
+
+        - id: 2.2.1
+          prompt: "Snowflakeのクエリによって返される行数を制限するSQLキーワードは何ですか？（2つ選択）"
+          multiselect: true
+          answer: "B C" 
+          choices: 
+            A: "ROW_NUMBER" 
+            B: "TOP" 
+            C: "LIMIT" 
+            D: "GET" 
+            E: "SELECT" 
+
+
+        - id: 2.2.2
+          prompt: "SnowflakeでSELECT * SQL文を使用する目的は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "すべての行を選択する" 
+            B: "テーブルのすべての列を選択する" 
+            C: "データベース内のすべてのクエリを選択する" 
+            D: "テーブルの最初の10列を選択する" 
+
+
+
+        - id: 2.2.3
+          prompt: "名前付きのステージmy_tableの内容を一覧表示するのはどのSQLコマンドですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "LIST @my_table;" 
+            B: "LIST @%my_table;" 
+            C: "LIST @~my_table;" 
+            D: "LIST %my_table;" 
+
+
+
+        - id: 2.2.4
+          prompt: "SnowflakeのUSE SCHEMAコマンドの目的は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "データベース内で新しいスキーマを作成する" 
+            B: "セッションに現在のスキーマを設定する" 
+            C: "既存のスキーマの所有権を取得する" 
+            D: "セッション内でスキーマ構造を変更する" 
+
+
+
+        - id: 2.2.5
+          prompt: "ユーザーが以下のコマンドを実行すると、何が返ってきますか？\n\n```sql\nSELECT count FROM my_table\nLIMIT 10;\n```"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "count列内の最も低い10個の値。" 
+            B: "count列内の最も高い10個の値。" 
+            C: "count列内のばらばらな10個の値。" 
+            D: "count列内の10以下のすべての値。" 
+
+    - id: 3.1
+      randomSelectCount: 3
+      items:
+
+        - id: 3.1.1
+          prompt: "Snowflakeのステージの目的は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "データをテーブルにロードする前にファイルを格納する" 
+            B: "クエリパフォーマンスのメトリックを保存する" 
+            C: "ファイルを永続的に保存する" 
+            D: "クエリ履歴を保存する" 
+
+
+
+        - id: 3.1.2
+          prompt: "Snowflakeで使用される以下のSQLコマンドは何ですか？\n\n```sql\nCOPY INTO table_name FROM @stage_name\n FILE_FORMAT = (FORMAT_NAME = 'csv_format');\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "ステージ内のデータに関するファイル形式をCSVファイル形式に変更し、テーブルにデータを挿入する。" 
+            B: "ステージからCSVテーブルデータを抽出し、新しいテーブルに挿入する。" 
+            C: "CSVテーブルデータをインポートして、データをステージに挿入する。" 
+            D: "CSVファイルからデータをロードし、テーブルに挿入する。" 
+
+
+
+        - id: 3.1.3
+          prompt: "COPY INTO SQLコマンドの目的は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "1つのテーブルから別のテーブルにデータをコピーする" 
+            B: "ステージからテーブルにデータをロードする" 
+            C: "ステージのすべてのファイルを複製する" 
+            D: "仮想ウェアハウスにデータをコピーする" 
+
+
+
+        - id: 3.1.4
+          prompt: "FILESパラメータをCOPY INTO SQLコマンドに設定する目的は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "ターゲットのテーブルを指定する" 
+            B: "ステージの位置を指定する" 
+            C: "ロードするファイルを指定する" 
+            D: "ロードするファイルのフォーマットを指定する" 
+
+
+
+        - id: 3.1.5
+          prompt: "Snowflakeテーブルに半構造化データをロードするのに推奨されるベストプラクティスは何ですか？（2つ選択）"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "VARIANTのデータ型を使用する。" 
+            B: "VARCHARのデータ型を使用する。" 
+            C: "ロード前にデータをフラット化する。" 
+            D: "COPY INTO コマンドを使用する。" 
+            E: "PUT コマンドを使用する。" 
+
+
+        - id: 3.1.6
+          prompt: "Snowflakeでサポートされている半構造化データの形式は何ですか？（3つ選択）"
+          multiselect: true
+          answer: "A B E" 
+          choices: 
+            A: "Avro" 
+            B: "JSON" 
+            C: "HTML" 
+            D: "YAML" 
+            E: "ORC" 
+            F: "VCF" 
+
+        - id: 3.1.7
+          prompt: "Snowflakeは半構造化データをどのデータ型で列に保存していますか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "TEXT" 
+            B: "STRING" 
+            C: "VARCHAR" 
+            D: "VARIANT" 
+
+
+
+        - id: 3.1.8
+          prompt: "次のSQLコマンドについて考えてください：\n\n```sql\nSELECT\n   weather:station.element\nFROM\n   weather_data;\n```\n\nデータが選択されている列の名前は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "weather" 
+            B: "station" 
+            C: "element" 
+            D: "weather_data" 
+
+
+
+        - id: 3.1.9
+          prompt: "FLATTENテーブル関数が実行されたときに返される列はどれですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "LEVEL" 
+            B: "VALUE" 
+            C: "ROWNUM" 
+            D: "OUTPUT" 
+
+
+
+        - id: 3.1.10
+          prompt: "SnowflakeのLISTコマンドは何のために使用されていますか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "指定されたステージのすべてのファイルを一覧表示する。" 
+            B: "特定のスキーマのすべてのテーブルを一覧表示する。" 
+            C: "指定されたロールに割り当てられているすべてのユーザーを一覧表示する。" 
+            D: "特定のオブジェクトに付与されたすべての権限を一覧表示する。" 
+
+
+
+        - id: 3.1.11
+          prompt: "Snowflakeの半構造化データと構造化データの違いは何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "構造化データはロードされると自動的に圧縮されるが、半構造化データは圧縮されない。" 
+            B: "構造化データはSnowflakeにロードされたときに列として格納されるのに対し、半構造化データは列として格納されない。" 
+            C: "構造化データは固定スキーマを持つのに対し、半構造データには階層のネストされた情報が含まれることがある。" 
+            D: "構造化データのテーブルは作成後に変更できるが、半構造化データのテーブルは変更するには再作成が必要となる。" 
+
+
+
+        - id: 3.1.12
+          prompt: "Snowflakeステージの特徴は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "ステージは1つのテーブルにのみデータをロードできる。" 
+            B: "ステージはSnowflakeがアクセスできるクラウドストレージのロケーションである。" 
+            C: "各名前空間には1つのステージのみがある（database.schema）。" 
+            D: "デフォルトでは、ACCOUNTADMINロールが割り当てられているユーザーのみにステージを作成できる。" 
+
+    - id: 3.2
+      randomSelectCount: 1
+      items:
+
+        - id: 3.2.1
+          prompt: "Snowflakeの仮想ウェアハウスに自動一時停止を有効にする影響は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "月間のウェアハウスのコストが安定する。" 
+            B: "ウェアハウスは特定の非利用期間後にドロップされる。" 
+            C: "特定の非利用期間後にウェアハウスは停止され、コストを減らす。" 
+            D: "ウェアハウスのサイズが自動的に調整され、クエリのパフォーマンスを改善する。" 
+
+
+
+        - id: 3.2.2
+          prompt: "仮想ウェアハウスのサイズをMediumからLargeに変更することは、どのようなウェアハウスのチューニングでしょうか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "スケールダウン" 
+            B: "スケールアップ" 
+            C: "スケールイン" 
+            D: "スケールアウト" 
+
+    - id: 3.3
+      randomSelectCount: 3
+      items:
+
+        - id: 3.3.1
+          prompt: "テーブルを作成するには、どのSQL文を使用できますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "CREATE TABLE table_name (column1 NULL, column2 NULL);" 
+            B: "CREATE TABLE table_name (column1 INT, column2 VARCHAR);" 
+            C: "CREATE TABLE table_name (column1 FORMAT, column2 FORMAT);" 
+            D: "CREATE TABLE table_name (INT column1, VARCHAR column2);" 
+
+
+
+        - id: 3.3.2
+          prompt: "Snowflakeで使用されるALTER TABLE  SQLコマンドは何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "既存のテーブルに新しい行を挿入する。" 
+            B: "標準のSnowflakeテーブルを削除する。" 
+            C: "テーブルメタデータを同期する。" 
+            D: "既存のテーブルの構造を変更する。" 
+
+
+
+        - id: 3.3.3
+          prompt: "Snowflakeで以下のSQLコマンドを実行すると何が起こりますか？\n\n```sql\nCOPY INTO table_2 FROM @stage_25;\n```"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "stage_25からtable_2にデータをロードする。" 
+            B: "table_2のデータをstage_25にアンロードする。" 
+            C: "テーブル名 table_2を作成し、データはstage_25から取得する。" 
+            D: "stage_25のデータをクローンして、table_2にロードする。" 
+
+
+
+        - id: 3.3.4
+          prompt: "Snowflakeで使用されるSHOW FILE FORMATS SQLコマンドは何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflakeでサポートされているすべてのファイル形式のリストを作成する。" 
+            B: "データベース内のすべてのファイルについて、特定のファイル形式のデータがあるのかをリストする。" 
+            C: "どのくらい異なるファイル形式を利用しているかについての情報を取得する。" 
+            D: "現在選択されているスキーマのファイル形式をリストする。" 
+
+
+
+        - id: 3.3.5
+          prompt: "Snowflake内でテーブルはどこにありますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "ステージ" 
+            B: "スキーマ" 
+            C: "ファイル形式" 
+            D: "仮想ウェアハウス" 
+
+
+
+        - id: 3.3.6
+          prompt: "Snowflake UIにおいて、どこでユーザーがアクセス可能なテーブルを確認することができますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "ファイルタブのメニュー内" 
+            B: "データベースのオブジェクトブラウザ内" 
+            C: "パッケージタブメニュー内" 
+            D: "テーブル名を指定するヘルプクエリ" 
+
+
+
+        - id: 3.3.7
+          prompt: "Snowsightでテーブルのプレビュー時に確認できる情報はどれですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "テーブル定義" 
+            B: "テーブルの最初の100行" 
+            C: "テーブルのEntity Relationship（ER）図" 
+            D: "テーブルが格納されている仮想ウェアハウスの名前" 
+
+
+
+        - id: 3.3.8
+          prompt: "以下のSQLコマンドはSnowflakeでどのように使用されますか？\n\n```sql\nINSERT INTO ROOT_DEPTH (ROOT_DEPTH_ID, RANGE_MIN, RANGE_MAX)\n VALUES (4,60,75);\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "テーブル内のデータの行の深さを制限する。" 
+            B: "2つのテーブルの行を1つのテーブルに統合する。" 
+            C: "テーブルに挿入するデータを選択する。" 
+            D: "テーブルに行を追加する。" 
+
+
+
+        - id: 3.3.9
+          prompt: "Snowsightのデータロードインターフェースを利用するメリットは何ですか？（2つ選択）"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "データ型を検出してくれる。" 
+            B: "ユーザーにテーブルのレコードとしてファイルの行を統合することを許可する。" 
+            C: "ユーザーにテーブルへのデータロードを最適化することを許可する。" 
+            D: "サポートされているファイルのレコードをテーブルに挿入することをユーザーに許可する。" 
+            E: "永続的なファイルフォーマットを作成し、将来のデータロードに使用できる。" 
+
+
+        - id: 3.3.10
+          prompt: "COPY INTOコマンドを使用してテーブルにデータをロードするときに、デフォルトのエラー処理設定は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "ABORT_STATEMENT" 
+            B: "CONTINUE" 
+            C: "SKIP_FILE" 
+            D: "VALIDATE" 
+
+
+
+        - id: 3.3.11
+          prompt: "COPY INTO SQLコマンドによって構造化データをSnowflakeにロードするには、どのオブジェクトが必要ですか？（3つ選択）"
+          multiselect: true
+          answer: "A B F" 
+          choices: 
+            A: "テーブル" 
+            B: "ステージ" 
+            C: "ビュー" 
+            D: "データ共有" 
+            E: "マイクロパーティション" 
+            F: "仮想ウェアハウス" 
+
+    - id: 3.4
+      randomSelectCount: 1
+      items:
+
+        - id: 3.4.1
+          prompt: "Snowflakeで非構造化データのロードに対応するファイルタイプはどれですか？（2つ選択）"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "PDF" 
+            B: "CSV" 
+            C: "DOCX" 
+            D: "JSON" 
+            E: "Avro" 
+
+
+        - id: 3.4.2
+          prompt: "非構造化データとは何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "定義されたデータモデルまたはスキーマに収まらないデータ。" 
+            B: "特定のデータタイプの要素またはキー値ペアを含むデータ。" 
+            C: "簡単なオブジェクトまたは配列の入れ子構造データ。" 
+            D: "タグやラベルなどを使用して情報の内容を分類可能なデータ。" 
+
+
+
+        - id: 3.4.3
+          prompt: "Snowflakeにおいて、どのデータフォーマットが非構造化データワークロードとして考えられますか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "パイプ区切りのCSVデータ" 
+            B: "3レベルにネストされたJSONデータ" 
+            C: "snappy圧縮されたPARQUETデータ" 
+            D: "請求額が含まれているPDFデータ" 
+
+
+
+        - id: 3.4.4
+          prompt: "Snowflakeでは非構造化データはどこに保存されていますか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "外部テーブル" 
+            B: "クラウドサービスレイヤー" 
+            C: "内部または外部ステージ" 
+            D: "テーブルのVARCHAR列" 
+
+    - id: 3.5
+      randomSelectCount: 3
+      items:
+
+        - id: 3.5.1
+          prompt: "SnowflakeのPARSE_DOCUMENT関数の主な使用目的は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "JSONデータを解析する" 
+            B: "PDFファイルからテキストを抽出する" 
+            C: "テキスト内の個人特定情報（PII）を識別する" 
+            D: "ディレクトリテーブルの使用によってメリットを得るデータを確認する" 
+
+
+
+        - id: 3.5.2
+          prompt: "AI_COMPLETE Snowflake Cortex LLM関数をどのように使用しますか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Cortexの実行中セッションを閉じる" 
+            B: "テキスト生成を自動化する" 
+            C: "Cortex LLMの実行用コードを完成させて検証する" 
+            D: "テキストを確認し、LLM関数に影響する変数を特定する" 
+
+
+
+        - id: 3.5.3
+          prompt: "Snowflake Cortex LLMのAI_CLASSIFY関数はどのように使用されますか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "定義されたラベルに基づいてデータを分類する" 
+            B: "ドキュメントからテキストを抽出する" 
+            C: "感情スコアを返答する" 
+            D: "テキスト生成を補完する" 
+
+
+
+        - id: 3.5.4
+          prompt: "Snowflake Cortex AIを使用して実行できるタスクは何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "複雑なデータを格納する。" 
+            B: "非構造化データを可視化する。" 
+            C: "長時間実行するクエリを最適化する。" 
+            D: "非構造化データからテキストを抽出する。" 
+
+
+
+        - id: 3.5.5
+          prompt: "Snowflake Cortex AIを使用して実行できるタスクは何ですか？（2つ選択）"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "データセキュリティを強化する。" 
+            B: "テキストを抽出し、分類する。" 
+            C: "半構造化データをロードする。" 
+            D: "シンプルな非構造化データワークフローを実現する。" 
+            E: "Snowflake Marketplaceでデータを共有する。" 
+
+
+        - id: 3.5.6
+          prompt: "Snowflake Cortex LLMのAI_TRANSLATE関数を使用する主な目的は何ですか？"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "与えられた入力テキストを1つの言語から別の言語に要約する。" 
+            B: "入力テキストの感情を分析し、指定された言語で結果を提供する。" 
+            C: "与えられた入力テキストをサポートされている1つの言語から別の言語に変換する。" 
+            D: "入力テキストから選択した単語を抽出し、サポートされている言語から別の言語に変換する。" 
+
+
+
+        - id: 3.5.7
+          prompt: "ユーザーが使用するモデルを指定できるのはどのSnowflake Cortex LLM関数ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SUMMARIZE" 
+            B: "AI_SENTIMENT" 
+            C: "AI_TRANSLATE" 
+            D: "AI_COMPLETE" 
+
+    - id: 4.1
+      randomSelectCount: 2
+      items:
+
+        - id: 4.1.1
+          prompt: "デフォルトのTime Travelのデータ保持期間は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "1日" 
+            B: "7日" 
+            C: "45日" 
+            D: "90日" 
+
+
+
+        - id: 4.1.2
+          prompt: "Time Travelを使用して完了できるタスクは何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "データ共有を通じて使用できていた以前のテーブルを復元する。" 
+            B: "最近削除または更新されたデータを復元してクエリする。" 
+            C: "以前削除したユーザーを復元し、すべてのユーザーデータを復元する。" 
+            D: "過去90日間に仮想ウェアハウスで実行されたクエリを監視する。" 
+
+
+
+        - id: 4.1.3
+          prompt: "Time Travelを使用するためにテーブルにアクセスすることができる期間を定義するパラメータはどれですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "DATA_RETENTION_TIME_IN_DAYS" 
+            B: "DATE_OUTPUT_FORMAT" 
+            C: "USE_CACHED_RESULT" 
+            D: "TIMEZONE" 
+
+
+
+        - id: 4.1.4
+          prompt: "Snowflakeテーブルのどのタイプが、データ保護の最も高いレベルを備えていますか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "永続テーブル        " 
+            B: "Transientテーブル    " 
+            C: "ディレクトリテーブル" 
+            D: "Temporaryテーブル" 
+
+
+
+        - id: 4.1.5
+          prompt: "Time Travelの目的は何ですか？"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "ユーザーに履歴データのアクセスを許可する" 
+            B: "タイムスタンプデータ型を自動的に管理する" 
+            C: "Snowflakeに履歴データを容易にロードする" 
+            D: "ユーザーのデータが常に復元できるようにする" 
+
+    - id: 4.2
+      randomSelectCount: 1
+      items:
+
+        - id: 4.2.1
+          prompt: "どのようにSnowflakeによってユーザーが安全にデータを共有できますか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflakeではユーザーがデータを複製して、コンシューマーと共有できる。" 
+            B: "Snowflakeではユーザーがデータを暗号化することで、コンシューマーと共有できる。" 
+            C: "Snowflakeではデータコンシューマーが外部のファイルリポジトリにアクセスする場所を提供する。" 
+            D: "Snowflakeではデータプロバイダーとデータコンシューマーとの間で安全にデータを共有する場所を提供する。" 
+
+
+
+        - id: 4.2.2
+          prompt: "Snowflake Marketplaceを利用するデータコンシューマの主なメリットは何ですか？"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "パブリックインターネットを使用して、データコンシューマーは共有されたデータにアクセスして、エクスポートすることができる。" 
+            B: "データコンシューマーは別のSnowflakeアカウントから共有されたテーブルを更新できる。" 
+            C: "データコンシューマーはSnowflakeのアカウントを持たないプロバイダーからデータを購入してアクセスできる。" 
+            D: "データプロバイダーがデータを変更しても、データコンシューマーは共有されたデータを利用できる。" 
+
+
+
+        - id: 4.2.3
+          prompt: "Snowflake Marketplaceを使用する際の考慮事項は何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Marketplaceプロバイダーはアカウントあたり、無料で1ペタバイト分のデータを共有できる。" 
+            B: "Marketplace経由で共有されるデータに対する変更は、すぐにデータコンシューマーが利用できる。" 
+            C: "Marketplaceのコンシューマーアカウントは、各アカウントについて100個までのデータプロダクトの利用ができる。" 
+            D: "データコンシューマーアカウント内のテーブルは、Marketplaceを通じて共有されたテーブルよりパフォーマンスが高い。" 
+
+
+
+        - id: 4.2.4
+          prompt: "Snowflake Marketplaceでデータプロダクトを検索するときに使用できるフィルターはどれですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "サイズ" 
+            B: "価格" 
+            C: "パフォーマンス" 
+            D: "互換性" 
+
+
+
+        - id: 4.2.5
+          prompt: "Snowflakeのアカウント所有者で、他のSnowflakeアカウントにデータ共有を行なっているのはどのような名前ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "データリーダー" 
+            B: "データプロバイダー" 
+            C: "データコンシューマー" 
+            D: "データアドミニストレーター" 
+
+
+
+        - id: 4.2.6
+          prompt: "Snowflake Marketplaceで共有されたデータのクエリパフォーマンスと、Data Exchangeで共有されたデータのクエリパフォーマンスの比較はどのようになるでしょうか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Snowflake Marketplaceで共有されたデータのクエリは、Data Exchangeで共有されたデータのクエリよりもパフォーマンスが高い。" 
+            B: "Snowflake Marketplaceで共有されたデータとData Exchangeで共有されたデータのクエリパフォーマンスの違いはない。" 
+            C: "Snowflake Marketplaceで共有されたデータに対するクエリは、Data Exchangeで共有されたデータに対するクエリよりも少し遅くなる。" 
+            D: "Data Exchangeで共有されたデータのクエリは、Snowflake Marketplaceで共有されたデータのクエリに比べて2倍のパフォーマンスとなる。" 
+
+
+
+        - id: 4.2.7
+          prompt: "Shareとは何ですか？"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Snowflakeのオブジェクトであり、リーダーアカウントを使用してのみアクセスできる。" 
+            B: "Snowflakeのオブジェクトであり、データベースを共有するに必要なすべての情報を保持している。" 
+            C: "Snowflakeのオブジェクトであり、セカンダリアカウントにデータを複製するに必要なすべての情報を保持している。" 
+            D: "Snowflakeのオブジェクトであり、外部から共有されたテーブルデータに関するメトリックを保持する。" 
+
+
+

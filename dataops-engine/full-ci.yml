@@ -1,0 +1,37 @@
+include:
+  - /pipelines/includes/bootstrap.yml
+
+  ## Build Event Instructions Homepage
+  - /pipelines/includes/local_includes/build_homepage.yml
+
+  ## Preflight checks (fail fast before any deploy work starts)
+  - /pipelines/includes/local_includes/preflight_check.yml
+
+  ## DCM Deploy (declarative objects: databases, schemas, roles, warehouses, procedures, policies)
+  - /pipelines/includes/local_includes/dcm_deploy.yml
+
+  ## External admin jobs (run against non-attendee admin accounts)
+  - /pipelines/includes/local_includes/dx_add_member.yml
+  - /pipelines/includes/local_includes/share_add_account.yml
+
+  ## Configure Attendee Account (post-DCM: data loading, grants, operational setup)
+  - /pipelines/includes/local_includes/configure_attendee_account.yml
+
+  ## Create learner and instructor users + per-user resources
+  - /pipelines/includes/local_includes/create_users.yml
+
+  ## Deploy Agent
+  - /pipelines/includes/local_includes/deploy_agent.yml
+
+  ## Redeploy Lab Notebooks (updates starter files in shared stage)
+  - /pipelines/includes/local_includes/deploy_notebooks.yml
+
+  ## Redeploy Workshop Configurator Streamlit
+  - /pipelines/includes/local_includes/deploy_streamlit.yml
+
+
+  ## Deploy Assessment Exam Streamlit
+  - /pipelines/includes/local_includes/deploy_exam_streamlit.yml
+
+  ## Post-deployment verification
+  - /pipelines/includes/local_includes/check_provision.yml

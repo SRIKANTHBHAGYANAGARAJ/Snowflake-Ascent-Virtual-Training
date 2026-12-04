@@ -1,0 +1,29 @@
+Download Repo:
+  stage: Download Files
+  extends:
+    - .agent_tag
+  variables:
+    DOWNLOAD_PATH: $CI_PROJECT_DIR/tmp
+    REPO_URL: $REMOTE_REPO_URL
+    # New variable for the GitHub PAT
+    GITHUB_TOKEN: $GITHUB_ACCESS_TOKEN
+  rules:
+    - if: $REMOTE_REPO_URL
+  image: $DATAOPS_PYTHON3_RUNNER_IMAGE
+  script:
+    - rm -rf $DOWNLOAD_PATH
+    - mkdir $DOWNLOAD_PATH
+    - rm -rf ~/.git* || true
+    - git config --global --unset-all core.sparseCheckout || true
+    - cd $CI_PROJECT_DIR/pipelines/includes/scripts
+    - pip install -r requirements.txt
+    # Pass the GitHub token as an environment variable to the script
+    - python3 download_repo.py --repo-url $REPO_URL --github-token $GITHUB_TOKEN
+    - ls $DOWNLOAD_PATH
+  icon: https://commons.wikimedia.org/wiki/File:GitHub_Invertocat_Logo.svg#/media/File:GitHub_Invertocat_Logo.svg
+  artifacts:
+    paths:
+      - $DOWNLOAD_PATH
+    expose_as: "dataopsreport"
+    name: "Solution Homepage"
+    expire_in: 52 weeks

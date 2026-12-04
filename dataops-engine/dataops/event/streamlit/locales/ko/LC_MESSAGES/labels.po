@@ -1,0 +1,101 @@
+# Korean translations for PACKAGE package
+# PACKAGE 패키지에 대한 한국어 번역문.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-06 09:06-0800\n"
+"PO-Revision-Date: 2025-01-31 09:43-0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ob_workshop_configurator_app.py:43
+#, python-brace-format
+msgid "Configuration complete for {animal}."
+msgstr "{animal} 설정 완료"
+
+#: ob_workshop_configurator_app.py:66
+msgid "Workshop Configurator :robot_face:"
+msgstr "워크숍 설정기 :robot_face:"
+
+#: ob_workshop_configurator_app.py:68
+msgid "Choose your language :globe_with_meridians:"
+msgstr ":globe_with_meridians:언어를 선택하세요"
+
+#: ob_workshop_configurator_app.py:78
+msgid "Your assigned learner name is:"
+msgstr "할당된 이름:"
+
+#: ob_workshop_configurator_app.py:81
+msgid ":x: Unable to detect assigned animal name."
+msgstr ":x: 할당된 동물 이름을 찾을 수 없습니다"
+
+#: ob_workshop_configurator_app.py:85
+msgid "Enter your name:"
+msgstr "이름을 입력하세요"
+
+#: ob_workshop_configurator_app.py:88
+msgid "Enter your email:"
+msgstr "이메일 주소를 입력하세요"
+
+#: ob_workshop_configurator_app.py:91
+msgid "Submit"
+msgstr "확인"
+
+#: ob_workshop_configurator_app.py:98
+msgid "The system has not been able to detect your assigned animal name."
+msgstr "시스템이 할당된 동물이름을 찾을 수 없습니다"
+
+#: ob_workshop_configurator_app.py:100
+msgid "Please enter your name."
+msgstr "이름을 입력해 주세요"
+
+#: ob_workshop_configurator_app.py:102
+msgid "Please enter your email."
+msgstr "이메일 주소를 입력해 주세요"
+
+#: ob_workshop_configurator_app.py:104
+msgid "Please enter a valid email address."
+msgstr "유효한 이메일 주소를 입력해 주세요."
+
+#: ob_workshop_configurator_app.py:109
+msgid "Generating notebooks...Please wait."
+msgstr "Notebook을 생성 중입니다... 잠시만 기다려 주세요."
+
+#: ob_workshop_configurator_app.py:111
+#, python-brace-format
+msgid "Thank you! {result}"
+msgstr "감사합니다! {result}"
+
+#: ob_workshop_configurator_app.py:116
+#, python-brace-format
+msgid ""
+"1. Ensure your role {animal}_LEARNER_RL is selected in the web UI (bottom "
+"left)."
+msgstr "1. 웹 UI에서 {animal}_LEARNER_RL 역할이 선택되었는지 확인하세요.(왼쪽 하단)"
+
+#: ob_workshop_configurator_app.py:119
+msgid "2. Navigate to Projects > Workspaces in the main menu."
+msgstr "2. 메인 메뉴에서 Projects > Workspaces로 이동합니다."
+
+#: ob_workshop_configurator_app.py:121
+msgid "3. From the Workspaces drop down menu, select {animal}_LABS."
+msgstr "3. Workspaces 드롭다운 메뉴에서 {animal}_LABS를 선택하세요."
+
+#: ob_workshop_configurator_app.py:123
+msgid "4. Open **LAB 1** notebook by clicking its name to get started!"
+msgstr "4. **LAB 1** 노트북의 이름을 클릭해 열어서 시작하세요!"
+
+#: ob_workshop_configurator_app.py:127
+#, python-brace-format
+msgid "An unexpected error occurred: {e}"
+msgstr "예상치 못한 오류가 발생했습니다: {e}"

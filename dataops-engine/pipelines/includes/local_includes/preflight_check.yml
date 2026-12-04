@@ -1,0 +1,16 @@
+Preflight Checks:
+  extends:
+    - .agent_tag
+  stage: "Attendee Account Setup"
+  image: $DATAOPS_SNOWFLAKE_RUNNER_IMAGE
+  script:
+    - if [ ! -f ~/.ssh/snowflake-key-pair ]; then mkdir -p ~/.ssh && printf '%s\n' "$DATAOPS_SNOWFLAKE_KEY_PAIR" > ~/.ssh/snowflake-key-pair && chmod 600 ~/.ssh/snowflake-key-pair; fi
+    - _COMPUTED_VARS_ROW=$(snowsql -a $DATAOPS_SNOWFLAKE_ACCOUNT -u $DATAOPS_SNOWFLAKE_USER --private-key-path ~/.ssh/snowflake-key-pair -o header=false -o timing=false -o friendly=false -o output_format=csv -q "select current_region();")
+    - REGION=$(echo "$_COMPUTED_VARS_ROW" | cut -d',' -f1 | tr -d '"')
+    - echo "DEBUG REGION=$REGION"
+    - if [ "$REGION" != "AWS_US_EAST_2" ]; then echo "ERROR - REGION=$REGION, expected AWS_US_EAST_2 - aborting before deploy"; exit 1; fi
+    - echo "REGION=$REGION" >> preflight_checks.env
+  artifacts:
+    reports:
+      dotenv: preflight_checks.env
+  icon: ${SNOWFLAKE_ICON}

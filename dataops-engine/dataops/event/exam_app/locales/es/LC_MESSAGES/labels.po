@@ -1,0 +1,95 @@
+# Spanish translations.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-021 09:06-0800\n"
+"POT-Creation-Date: 2026-07-021 09:06-0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: streamlit_app.py:52
+msgid "Start Assessment"
+msgstr "Comenzar la evaluación"
+
+#: streamlit_app.py:52
+msgid "First Name"
+msgstr "Nombre de pila"
+
+#: streamlit_app.py:52
+msgid "Middle Name"
+msgstr "Segundo nombre"
+
+#: streamlit_app.py:52
+msgid "Last Name"
+msgstr "Apellido"
+
+#: streamlit_app.py:52
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: streamlit_app.py:52
+msgid "Confirm Email"
+msgstr "Confirmar correo electrónico"
+
+#: streamlit_app.py:52
+msgid "Please provide your name and email."
+msgstr "Por favor, proporcione su nombre y correo electrónico."
+
+#: streamlit_app.py:52
+msgid "Please provide a valid email address."
+msgstr "Por favor, proporcione una dirección de correo electrónico válida."
+
+#: streamlit_app.py
+msgid "Email addresses do not match. Check your email address carefully."
+msgstr "Las direcciones de correo electrónico no coinciden. Revise detenidamente su dirección de correo electrónico."
+
+#: streamlit_app.py
+msgid "Starting exam..."
+msgstr "Iniciando el examen..."
+
+#: streamlit_app.py
+msgid "Submit"
+msgstr "Entregar"
+
+#: streamlit_app.py
+msgid "There was an error reporting your test results."
+msgstr "Se produjo un error al informar los resultados de su prueba."
+
+#: streamlit_app.py
+msgid "Retry"
+msgstr "Rever"
+
+#: streamlit_app.py
+#, python-brace-format
+msgid "You may attempt this exam {r} more time(s)."
+msgstr "Puede intentar este examen {r} vez/veces más."
+
+#: streamlit_app.py
+msgid "You are no longer allowed to attempt this exam."
+msgstr "Ya no se le permite intentar este examen."
+
+#: streamlit_app.py
+msgid "Are you sure you want to submit your answers. You cannot undo this action."
+msgstr "¿Está seguro de que desea enviar sus respuestas? No podrá deshacer esta acción."
+
+#: streamlit_app.py
+msgid "Submit all answers"
+msgstr "Envía todas las respuestas."
+
+#: streamlit_app.py
+msgid "Submitting exam..."
+msgstr "Enviando el examen..."
+
+#: streamlit_app.py
+#, python-brace-format
+msgid "You have not answered {incomplete_count} question(s). Be sure to provide an answer to all questions, then try again."
+msgstr "No ha respondido a {incomplete_count} pregunta(s). Asegúrese de responder a todas las preguntas y vuelva a intentarlo."

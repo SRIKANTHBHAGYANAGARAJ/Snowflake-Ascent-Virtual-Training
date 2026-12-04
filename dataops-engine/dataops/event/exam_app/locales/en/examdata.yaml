@@ -1,0 +1,1013 @@
+exam:
+  passingPercent: 0.8
+  timeLimitMinutes: 60
+  maxAttempts: 3
+  questionBanks:
+    - id: 1.1
+      randomSelectCount: 2
+      items:
+        - id: 1.1.1
+          prompt: "What is a fundamental concept related to the Snowflake Platform?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake is built upon big data platforms, such as Hadoop." 
+            B: "Snowflake is built to use any existing database technology, such as Amazon Redshift." 
+            C: "Snowflake is built on a SQL query engine, natively designed for use on-premises." 
+            D: "Snowflake is built with a SQL query engine, designed for the cloud." 
+
+        - id: 1.1.2
+          prompt: "What are characteristics of the Snowflake Platform? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A E" 
+          choices: 
+            A: "There is no infrastructure to provision and maintain." 
+            B: "Snowflake is responsible for all data security." 
+            C: "Snowflake can run on private infrastructures on-premises." 
+            D: "Snowflake supports column-level security not row-level security." 
+            E: "Snowflake handles platform maintenance, management, and upgrades." 
+
+        - id: 1.1.3
+          prompt: "What is a key feature of Snowflake data storage?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Data is automatically encrypted." 
+            B: "Stored data is not compressed." 
+            C: "Snowflake limits the amount of data that can be stored." 
+            D: "Storing data does not increase the cost of using Snowflake." 
+
+        - id: 1.1.4
+          prompt: "What is created in the Cloud Services layer of the Snowflake architecture?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Metadata" 
+            B: "Dashboards" 
+            C: "Micro-partitions" 
+            D: "Virtual warehouses" 
+
+        - id: 1.1.5
+          prompt: "What Snowflake parameter is configured in the Query Processing layer?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "The sizing of virtual warehouses" 
+            B: "The types of tables available in an account" 
+            C: "The minimum and maximum micro-partition limits" 
+            D: "The minimum and maximum serverless compute limits" 
+
+
+    - id: 1.2
+      randomSelectCount: 2
+      items:
+        - id: 1.2.1
+          prompt: "What Snowflake feature or service uses the same interface to process data, perform visual data analysis, and run data science and data engineering workflows?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake Data Clean Room" 
+            B: "The Snowflake CLI" 
+            C: "Snowflake Dashboards" 
+            D: "Snowflake Notebooks" 
+
+        - id: 1.2.2
+          prompt: "What is the name of Snowflake's default web-based interface?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "SnowSQL" 
+            B: "Snowflake CLI" 
+            C: "Snowpark" 
+            D: "Snowsight" 
+
+        - id: 1.2.3
+          prompt: "What are computer language considerations when using Snowflake interfaces? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "D E" 
+          choices: 
+            A: "Worksheets can only be written in SQL." 
+            B: "Dashboards can be written in JavaScript." 
+            C: "Databases can process queries using Scala." 
+            D: "Notebook cells can be written in SQL." 
+            E: "Notebook cells can be written in Python." 
+
+        - id: 1.2.4
+          prompt: "What task can be performed on the Snowsight Schema Details page?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Share a schema with a different account." 
+            B: "Edit the schema metrics." 
+            C: "Truncate the schema data." 
+            D: "Change the schema name." 
+
+
+
+    - id: 1.3
+      randomSelectCount: 2
+      items:
+        - id: 1.3.1
+          prompt: "How can Snowsight be used to identify previously-executed queries?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Check the Admin menu." 
+            B: "Review the Cost Management metrics." 
+            C: "Execute the EXPLAIN command." 
+            D: "Review the Query History page." 
+
+        - id: 1.3.2
+          prompt: "How can Snowsight be used to monitor the performance of a virtual warehouse?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Use the LOAD_HISTORY view." 
+            B: "Use the QUERY_HISTORY view." 
+            C: "Use the SHOW WAREHOUSES command." 
+            D: "Use the DESCRIBE WAREHOUSE command." 
+
+        - id: 1.3.3
+          prompt: "What information can be accessed using the Snowsight Monitoring tab?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Query execution history" 
+            B: "Virtual warehouse usage metrics" 
+            C: "Database Time Travel snapshots" 
+            D: "Database schema changes history" 
+
+        - id: 1.3.4
+          prompt: "What types of worksheets can be created in Snowsight? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "SQL" 
+            B: "Java" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+        - id: 1.3.5
+          prompt: "What actions can be performed on a database using the Snowsight database object explorer? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "B E" 
+          choices: 
+            A: "Disconnect it." 
+            B: "Rename it." 
+            C: "Encrypt it." 
+            D: "Move it." 
+            E: "Drop it." 
+            
+        - id: 1.3.6
+          prompt: "In the Snowsight Query History, what attribute uniquely identifies each query?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Query ID" 
+            B: "Session ID" 
+            C: "Account ID" 
+            D: "Transaction ID" 
+
+
+    - id: 1.4
+      randomSelectCount: 3
+      items:
+        - id: 1.4.1
+          prompt: "What is a benefit of using Python variable substitution in SQL queries in Snowflake Notebooks?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "It encrypts the data." 
+            B: "It improves query performance." 
+            C: "It allows for dynamic query generation." 
+            D: "It identifies missing packages from the notebook." 
+
+        - id: 1.4.2
+          prompt: "What cell types are available in Snowflake Notebooks? \n\n*(Select THREE)*"
+          multiselect: true
+          answer: "A E F" 
+          choices: 
+            A: "SQL" 
+            B: "Scala" 
+            C: "Java" 
+            D: "R" 
+            E: "Python" 
+            F: "Markdown"
+
+        - id: 1.4.3
+          prompt: "Which coding languages are supported in Snowflake Notebooks? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "Java" 
+            B: "SQL" 
+            C: "JavaScript" 
+            D: "Python" 
+            E: "Scala" 
+
+        - id: 1.4.4
+          prompt: "What syntax will enable the use of a Python string variable named myvar, in a SQL cell within a Snowflake Notebook?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "myvar" 
+            B: "{{myvar}}" 
+            C: "$myvar" 
+            D: "\"myvar\"" 
+
+        - id: 1.4.5
+          prompt: "What is the purpose of the Start button in the toolbar of Snowflake Notebooks?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Executes a SQL statement." 
+            B: "Initiates the capture of logging and tracing information." 
+            C: "Begins the top-down cell-by-cell execution of the notebook." 
+            D: "Initiates a notebook session and sets its label to active when ready." 
+
+        - id: 1.4.6
+          prompt: "What does a steady green cell status indicate in Snowflake Notebooks?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "The virtual warehouse is active." 
+            B: "The cell was modified but has not run." 
+            C: "The cell ran in the current session without errors." 
+            D: "The cell ran in the current session and an error occurred." 
+
+        - id: 1.4.7
+          prompt: "What is a Markdown cell in Snowflake Notebooks?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "A cell that contains older data" 
+            B: "A cell that is nested in other cells" 
+            C: "A cell that allows the user to format the cell text" 
+            D: "A cell that contains data in more than one computer languages" 
+
+        - id: 1.4.8
+          prompt: "What code will reference the results of a previously-run SQL cell, named my_cell, in another Snowflake Notebook cell?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "SELECT $my_cell;" 
+            B: "my_cell.to_df()" 
+            C: "my_df = my_cell" 
+
+
+    - id: 1.5
+      randomSelectCount: 3
+      items:
+        - id: 1.5.1
+          prompt: "What are characteristics of schemas in Snowflake? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "A schema is contained in a database." 
+            B: "A schema is an immutable object." 
+            C: "Each schema is available to a single role." 
+            D: "Schemas are used to organize database objects." 
+            E: "Schemas contain virtual warehouses." 
+
+        - id: 1.5.2
+          prompt: "What data type is recommended for storing a large text string in Snowflake?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "OBJECT" 
+            B: "ARRAY" 
+            C: "VARCHAR" 
+            D: "BOOLEAN" 
+
+        - id: 1.5.3
+          prompt: "Which data type is recommended to store a true or false value in Snowflake?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "BLOB" 
+            B: "INTEGER" 
+            C: "BOOLEAN" 
+            D: "NUMBER" 
+
+        - id: 1.5.4
+          prompt: "What is a key characteristic of a Snowflake virtual warehouse?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "It permanently stores data." 
+            B: "It manages account roles." 
+            C: "It provides compute resources." 
+            D: "It encrypts data." 
+
+        - id: 1.5.5
+          prompt: "What Snowflake object is used to store data?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "View" 
+            B: "Table" 
+            C: "Stored procedure" 
+            D: "Virtual warehouse" 
+
+        - id: 1.5.6
+          prompt: "What is the purpose of a virtual warehouse in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "To store raw data files" 
+            B: "To act as a container to store objects" 
+            C: "To act as a container for stored schemas" 
+            D: "To provide compute resources for queries" 
+
+        - id: 1.5.7
+          prompt: "What objects can be put into a Snowflake schema? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "Table" 
+            B: "Database" 
+            C: "Virtual warehouse" 
+            D: "View" 
+            E: "Account" 
+
+        - id: 1.5.8
+          prompt: "Which data types are considered VARCHAR in Snowflake? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "TEXT" 
+            B: "BINARY" 
+            C: "STRING" 
+            D: "VARIANT" 
+            E: "NUMERIC" 
+
+
+    - id: 2.1
+      randomSelectCount: 2
+      items:
+        - id: 2.1.1
+          prompt: "What is the impact of changing a role on the objects a user can see in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "The user will see all objects in the Snowflake account." 
+            B: "The user will only see objects owned by the new role." 
+            C: "The user will lose access to all the objects in their previously assigned database." 
+            D: "The user will be able to see objects based on the privileges of the new role." 
+
+        - id: 2.1.2
+          prompt: "What is the purpose of the SHOW GRANTS SQL command in Snowflake?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "To list all users in the account" 
+            B: "To list all roles in the account" 
+            C: "To list all roles granted to a user" 
+            D: "To list all databases in the account" 
+
+        - id: 2.1.3
+          prompt: "What is the SHOW USERS SQL command used for in Snowflake?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "To list all the users in the system" 
+            B: "To list all the privileges granted to a user" 
+            C: "To list all the roles in a Snowflake account" 
+            D: "To list all the privileges granted to the users in the Snowflake account" 
+
+        - id: 2.1.4
+          prompt: "What is the purpose of assigning roles to users in Snowflake?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To control which data types users can query" 
+            B: "To manage and enforce permissions on objects" 
+            C: "To optimize query execution plans" 
+            D: "To define user tasks" 
+
+        - id: 2.1.5
+          prompt: "What is the recommended way to provide a role with access to a Snowflake object?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Grant privileges to the role." 
+            B: "Assign the PUBLIC role." 
+            C: "Transfer ownership of the object to the role. " 
+            D: "Clone the object and grant the role privileges to the cloned object." 
+
+        - id: 2.1.6
+          prompt: "Which role is a system-defined role in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "DATA_ENGINEER" 
+            B: "SNOWFLAKE_ADMIN" 
+            C: "SNOWFLAKE_DBA" 
+            D: "USERADMIN" 
+
+
+    - id: 2.2
+      randomSelectCount: 2
+      items:
+        - id: 2.2.1
+          prompt: "Which SQL keyword is used to constrain the number of rows returned by a query in Snowflake? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "B C" 
+          choices: 
+            A: "ROW_NUMBER" 
+            B: "TOP" 
+            C: "LIMIT" 
+            D: "GET" 
+            E: "SELECT" 
+
+        - id: 2.2.2
+          prompt: "What is the purpose of using the SELECT * SQL statement in Snowflake?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To select all rows from a table" 
+            B: "To select all columns from a table" 
+            C: "To select all queries in a database" 
+            D: "To select the first 10 columns from a table" 
+
+        - id: 2.2.3
+          prompt: "What SQL command can be used to list the contents of a named stage called my_table?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "LIST @my_table;" 
+            B: "LIST @%my_table;" 
+            C: "LIST @~my_table;" 
+            D: "LIST %my_table;" 
+
+        - id: 2.2.4
+          prompt: "What is the purpose of the USE SCHEMA command in Snowflake?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To create a new schema in a database" 
+            B: "To set the current schema for a session" 
+            C: "To take ownership of an existing schema" 
+            D: "To modify the schema structure in a session" 
+
+        - id: 2.2.5
+          prompt: "What will be returned when a user runs this command?\n\n```sql\nSELECT count FROM my_table\nLIMIT 10;\n```"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "The lowest 10 values in the count column." 
+            B: "The highest 10 values in the count column." 
+            C: "A non-deterministic set of 10 values in the count column." 
+            D: "All values in the count column that are less than or equal to 10." 
+
+
+    - id: 3.1
+      randomSelectCount: 3
+      items:
+        - id: 3.1.1
+          prompt: "What is the purpose of a stage in Snowflake?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "To store files before loading data into tables" 
+            B: "To log and store query performance metrics" 
+            C: "To permanently store files" 
+            D: "To store query history" 
+
+        - id: 3.1.2
+          prompt: "What is this SQL command used for in Snowflake?\n\n```sql\nCOPY INTO table_name \nFROM @stage_name \nFILE_FORMAT = (FORMAT_NAME = 'csv_format');\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "To change the file format of data in a stage to a CSV file format and insert the data into a table." 
+            B: "To extract CSV table data from a stage and insert the data into a new table." 
+            C: "To import CSV table data and insert the data into a stage." 
+            D: "To load data from a CSV file and insert the data into a table." 
+
+        - id: 3.1.3
+          prompt: "What is the purpose of the COPY INTO SQL command?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To copy data from one table into another" 
+            B: "To load data from a stage into a table" 
+            C: "To duplicate all files on a stage " 
+            D: "To copy data into a virtual warehouse" 
+
+        - id: 3.1.4
+          prompt: "What is the purpose of setting the FILES parameter in the COPY INTO SQL command?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "To specify the target table" 
+            B: "To specify the stage location" 
+            C: "To specify the files to be loaded" 
+            D: "To specify the format of the files to be loaded" 
+
+        - id: 3.1.5
+          prompt: "What are recommended best practices for loading semi-structured data into a Snowflake table? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "Use the VARIANT data type." 
+            B: "Use the VARCHAR data type." 
+            C: "Flatten the data before loading." 
+            D: "Use the COPY INTO command." 
+            E: "Use the PUT command." 
+
+        - id: 3.1.6
+          prompt: "Which semi-structured data formats are supported in Snowflake? \n\n*(Select THREE)*"
+          multiselect: true
+          answer: "A B E" 
+          choices: 
+            A: "Avro" 
+            B: "JSON" 
+            C: "HTML" 
+            D: "YAML" 
+            E: "ORC" 
+            F: "VCF"
+
+        - id: 3.1.7
+          prompt: "Snowflake stores semi-structured data in a column of which data type?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "TEXT" 
+            B: "STRING" 
+            C: "VARCHAR" 
+            D: "VARIANT" 
+
+        - id: 3.1.8
+          prompt: "Consider this SQL command: \n\n```sql\nSELECT\n  weather:station.element\nFROM\n  weather_data;\n```\n\nWhat is the name of the column that data is being selected from?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "weather" 
+            B: "station" 
+            C: "element" 
+            D: "weather_data" 
+
+        - id: 3.1.9
+          prompt: "Which column is returned when the FLATTEN table function is executed?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "LEVEL" 
+            B: "VALUE" 
+            C: "ROWNUM" 
+            D: "OUTPUT" 
+
+        - id: 3.1.10
+          prompt: "What is the LIST command used for in Snowflake?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Lists all the files in a given stage." 
+            B: "Lists all the tables in a specific schema." 
+            C: "Lists all the users assigned to a given role." 
+            D: "Lists all the privileges granted on a specific object." 
+
+        - id: 3.1.11
+          prompt: "What differentiates semi-structured data from structured data in Snowflake?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "Structured data is automatically compressed when it is loaded, but semi-structured data is not." 
+            B: "Structured data is stored as columns when it is loaded into Snowflake, while semi-structured data is not." 
+            C: "Structured data has a fixed schema, while semi-structured data can contain hierarchies of nested information." 
+            D: "A table with structured data can be altered after it is created, but a table with semi-structured data must be recreated to be altered." 
+              
+
+        - id: 3.1.12
+          prompt: "What is a characteristic of a Snowflake stage?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "A stage can only load data into a single table." 
+            B: "A stage is a cloud storage location that Snowflake can access." 
+            C: "There can be only one stage in each namespace (database.schema)." 
+            D: "By default, stages can only be created by a user who has been assigned the ACCOUNTADMIN role." 
+              
+
+
+    - id: 3.2
+      randomSelectCount: 1
+      items:
+        - id: 3.2.1
+          prompt: "What is the impact of enabling auto-suspend on a Snowflake virtual warehouse?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "The warehouse costs will stabilize from month-to-month." 
+            B: "The warehouse will be dropped after a specified period of inactivity." 
+            C: "The warehouse will be stopped after a specified period of inactivity, reducing costs." 
+            D: "The size of the warehouse will adjust automatically, improving query performance." 
+              
+
+        - id: 3.2.2
+          prompt: "Changing the size of a virtual warehouse from a Medium to a Large refers to what type of warehouse tuning?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Scaling down" 
+            B: "Scaling up" 
+            C: "Scaling in" 
+            D: "Scaling out" 
+              
+
+
+    - id: 3.3
+      randomSelectCount: 3
+      items:
+        - id: 3.3.1
+          prompt: "Which SQL statement can be used to create a table?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "CREATE TABLE table_name (column1 NULL, column2 NULL);" 
+            B: "CREATE TABLE table_name (column1 INT, column2 VARCHAR);" 
+            C: "CREATE TABLE table_name (column1 FORMAT, column2 FORMAT);" 
+            D: "CREATE TABLE table_name (INT column1, VARCHAR column2);" 
+              
+
+        - id: 3.3.2
+          prompt: "What is the ALTER TABLE SQL command used for in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Insert a new row into an existing table." 
+            B: "Delete a standard Snowflake table." 
+            C: "Synchronize the table metadata." 
+            D: "Modify the structure of an existing table." 
+              
+
+        - id: 3.3.3
+          prompt: "What will executing this SQL command do in Snowflake?\n\n```sql\nCOPY INTO table_2 FROM @stage_25;\n```"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Load data from stage_25 into table_2." 
+            B: "Unload the data from table_2 into stage_25." 
+            C: "Create a table named table_2 with data from stage_25." 
+            D: "Clone the data in stage_25 and load the data into table_2." 
+              
+
+        - id: 3.3.4
+          prompt: "What is the `SHOW FILE FORMATS` SQL command used for in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Create a list of all of the file formats currently supported by Snowflake." 
+            B: "List all of the files in a database that have data in a given file format." 
+            C: "Get information about how different file formats should be used." 
+            D: "List the file formats in the currently-selected schema." 
+              
+
+        - id: 3.3.5
+          prompt: "Where do tables reside in Snowflake?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Stages" 
+            B: "Schemas" 
+            C: "File formats" 
+            D: "Virtual warehouses" 
+              
+
+        - id: 3.3.6
+          prompt: "Where can a user identify the tables to which they have access using the Snowflake UI?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Under the Files tab menu" 
+            B: "Under the Databases object browser" 
+            C: "Under the Packages tab menu" 
+            D: "In a help query specifying the table name" 
+              
+
+        - id: 3.3.7
+          prompt: "What information is available when previewing a table in Snowsight?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "The table definition" 
+            B: "The first 100 rows of the table" 
+            C: "The Entity Relationship (ER) diagram for the table" 
+            D: "The name of the virtual warehouse where the table is stored" 
+              
+
+        - id: 3.3.8
+          prompt: "What would this SQL command be used for in Snowflake?\n\n```sql\nINSERT INTO ROOT_DEPTH (ROOT_DEPTH_ID, RANGE_MIN, RANGE_MAX) \nVALUES (4,60,75);\n```"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Limit the depth of rows of data included in a table." 
+            B: "Merge the rows in two tables into one table." 
+            C: "Select the data to be inserted into a table." 
+            D: "Add rows into a table." 
+              
+
+        - id: 3.3.9
+          prompt: "What are the benefits of using the Snowsight data loading interface? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A D" 
+          choices: 
+            A: "It will try to detect data types." 
+            B: "It lets a user merge file rows into the table records." 
+            C: "It allows a user to optimize data loading into a table." 
+            D: "It allows a user to insert the records of a supported file into a table." 
+            E: "It creates permanent file formats that can be used to load data in the future. " 
+
+        - id: 3.3.10
+          prompt: "When loading data into a table using the COPY INTO command, what is the default error-handling setting? "
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "ABORT_STATEMENT" 
+            B: "CONTINUE" 
+            C: "SKIP_FILE" 
+            D: "VALIDATE" 
+              
+
+        - id: 3.3.11
+          prompt: "What objects are required to use the COPY INTO SQL command to load structured data into Snowflake? \n\n*(Select THREE)*"
+          multiselect: true
+          answer: "A B F" 
+          choices: 
+            A: "A table" 
+            B: "A stage" 
+            C: "A view" 
+            D: "A data share" 
+            E: "Micro-partitions" 
+            F: "A virtual warehouse"
+
+
+    - id: 3.4
+      randomSelectCount: 1
+      items:
+        - id: 3.4.1
+          prompt: "Which file types are supported for loading unstructured data in Snowflake? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "A C" 
+          choices: 
+            A: "PDF" 
+            B: "CSV" 
+            C: "DOCX" 
+            D: "JSON" 
+            E: "Avro" 
+
+        - id: 3.4.2
+          prompt: "What is unstructured data?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "Data that does not fit into a predefined data model or schema." 
+            B: "Data that contains elements or key-value pairs with specific data types." 
+            C: "Data that can be nested into simpler objects or arrays or organized hierarchically." 
+            D: "Data that contains tags or other labels that can be used to classify information within the data." 
+              
+
+        - id: 3.4.3
+          prompt: "Which data format is considered an unstructured workload in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "CSV data that contains pipe-delimited data" 
+            B: "JSON data with three levels of nesting" 
+            C: "PARQUET data with snappy compression" 
+            D: "PDF data that contains invoice amounts" 
+              
+
+        - id: 3.4.4
+          prompt: "Where is unstructured data stored in Snowflake?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "In external tables" 
+            B: "In the Cloud Services layer" 
+            C: "In internal or external stages" 
+            D: "In tables with a single VARCHAR column" 
+              
+
+
+    - id: 3.5
+      randomSelectCount: 3
+      items:
+        - id: 3.5.1
+          prompt: "What is the PRIMARY purpose of the use of the PARSE_DOCUMENT function in Snowflake?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To parse JSON data" 
+            B: "To extract text from PDF files" 
+            C: "To identify any Personally Identifiable Information (PII) in text" 
+            D: "To identify data that will benefit from the use of a directory table" 
+              
+
+        - id: 3.5.2
+          prompt: "What is the AI_COMPLETE Snowflake Cortex AI function used for?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "To close a running Cortex session" 
+            B: "To automate the generation of a text response" 
+            C: "To finalize and validate the code to be used to run the Cortex LLM" 
+            D: "To review text and identify variables that will slow down the LLM functions" 
+              
+
+        - id: 3.5.3
+          prompt: "What is the AI_CLASSIFY Snowflake Cortex AI function used for?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "To categorize data based on predefined labels" 
+            B: "To extract text from documents" 
+            C: "To return a sentiment score" 
+            D: "To generate text completions" 
+              
+
+        - id: 3.5.4
+          prompt: "What task can be performed using Snowflake Cortex AI?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Store complex data." 
+            B: "Visualize unstructured data." 
+            C: "Optimize long-running queries." 
+            D: "Extract text from unstructured data." 
+              
+
+        - id: 3.5.5
+          prompt: "What tasks can be performed using Snowflake Cortex AI? \n\n*(Select TWO)*"
+          multiselect: true
+          answer: "B D" 
+          choices: 
+            A: "Enhanced data security." 
+            B: "Extract and classify text." 
+            C: "Load semi-structured data." 
+            D: "Simplify unstructured data workflows." 
+            E: "Share data through the Snowflake Marketplace." 
+
+        - id: 3.5.6
+          prompt: "What is the PRIMARY purpose for using the AI_TRANSLATE function in the Snowflake Cortex LLM?"
+          multiselect: false
+          answer: "C" 
+          choices: 
+            A: "Summarize the given input text in one language to another language." 
+            B: "Analyze the sentiment of input text and provide the results in the specified language." 
+            C: "Convert the given input text from one supported language into another language." 
+            D: "Extract selected words in the input text and convert the words from one supported language to another language." 
+              
+
+        - id: 3.5.7
+          prompt: "Which function should be used to extract text and data from scanned PDF files stored in Snowflake?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "AI_COMPLETE" 
+            B: "AI_SENTIMENT" 
+            C: "AI_CLASSIFY_TEXT" 
+            D: "AI_PARSE_DOCUMENT" 
+              
+
+
+    - id: 4.1
+      randomSelectCount: 2
+      items:
+        - id: 4.1.1
+          prompt: "What is the default Time Travel data retention period?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "1 day" 
+            B: "7 days" 
+            C: "45 days" 
+            D: "90 days" 
+              
+
+        - id: 4.1.2
+          prompt: "What task can be completed using Time Travel?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Undrop tables that were previously available through a data share." 
+            B: "Recover and query data that has been recently deleted or updated." 
+            C: "Undrop a user who was previously dropped and recover all the user's data." 
+            D: "Monitor the queries that were run on a virtual warehouse in the last 90 days." 
+              
+
+        - id: 4.1.3
+          prompt: "What parameter is used to define how long Time Travel can be used to access a table?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "DATA_RETENTION_TIME_IN_DAYS" 
+            B: "DATE_OUTPUT_FORMAT" 
+            C: "USE_CACHED_RESULT" 
+            D: "TIMEZONE" 
+              
+
+        - id: 4.1.4
+          prompt: "Which type of Snowflake table provides the HIGHEST level of data protection?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "A permanent table" 
+            B: "A transient table" 
+            C: "A directory table" 
+            D: "A temporary table" 
+              
+
+        - id: 4.1.5
+          prompt: "What is the purpose of Time Travel?"
+          multiselect: false
+          answer: "A" 
+          choices: 
+            A: "To allow users to access historical data" 
+            B: "To automatically manage timestamp data types" 
+            C: "To facilitate the loading of historical data into Snowflake" 
+            D: "To ensure that users' data can be recovered at any time" 
+              
+
+
+    - id: 4.2
+      randomSelectCount: 1
+      items:
+        - id: 4.2.1
+          prompt: "How does Snowflake support users' ability to securely share data?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Snowflake allows users to replicate data and share it with consumers." 
+            B: "Snowflake allows users to encrypt data so that it can be shared with consumers." 
+            C: "Snowflake provide a place for data consumers to access external file repositories." 
+            D: "Snowflake provides a place to share data securely between data providers and data consumers." 
+              
+
+        - id: 4.2.2
+          prompt: "What is the PRIMARY benefit for data consumers using the Snowflake Marketplace?"
+          multiselect: false
+          answer: "D" 
+          choices: 
+            A: "Data consumers can access and export shared data using the public internet." 
+            B: "Data consumers can update tables shared from another Snowflake account." 
+            C: "Data consumers can purchase and access data from providers who do not have Snowflake accounts." 
+            D: "Shared data is available to data consumers when data providers make changes to the data." 
+              
+
+        - id: 4.2.3
+          prompt: "What is a consideration when using the Snowflake Marketplace?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "The Marketplace providers can share up to 1 Petabyte of data per account at no charge." 
+            B: "Changes to data shared through the Marketplace are immediately available to data consumers." 
+            C: "Marketplace consumer accounts can consume a maximum of 100 data products for each account." 
+            D: "Tables in a Snowflake data consumer account are more performant than tables shared through the Marketplace." 
+              
+
+        - id: 4.2.4
+          prompt: "What filter can be used when searching for data products on the Snowflake Marketplace?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Size" 
+            B: "Price" 
+            C: "Performance" 
+            D: "Compatibility" 
+              
+
+        - id: 4.2.5
+          prompt: "What is the name for a Snowflake account holder who shares data with other Snowflake accounts?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "A data reader" 
+            B: "A data provider" 
+            C: "A data consumer" 
+            D: "A data administrator" 
+              
+
+        - id: 4.2.6
+          prompt: "How does query performance of data shared through the Snowflake Marketplace compare to query performance of data shared through a Data Exchange?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "Queries on data shared in the Snowflake Marketplace are much more performant than queries on data shared in a Data Exchange." 
+            B: "There is no difference in query performance on data shared in the Snowflake Marketplace compared to query performance on data shared in a Data Exchange." 
+            C: "Queries on data shared in the Snowflake Marketplace will run slightly slower than queries run on data shared in a Data Exchange." 
+            D: "Queries on data shared through a Data Exchange will be twice as performant as a queries run on data shared through the Snowflake Marketplace." 
+              
+
+        - id: 4.2.7
+          prompt: "What is a share?"
+          multiselect: false
+          answer: "B" 
+          choices: 
+            A: "A Snowflake object that can only be accessed by using a reader account." 
+            B: "A Snowflake object that holds all of the information required to share a database." 
+            C: "A Snowflake object that holds all the information required to replicate data into a secondary account." 
+            D: "A Snowflake object that holds the metrics about table data that has been shared outside of Snowflake." 
+              
+

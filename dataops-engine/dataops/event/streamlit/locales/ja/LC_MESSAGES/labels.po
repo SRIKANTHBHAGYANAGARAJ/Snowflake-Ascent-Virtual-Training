@@ -1,0 +1,104 @@
+# Japanese translations for PACKAGE package
+# PACKAGE パッケージに対する英訳.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-06 09:06-0800\n"
+"PO-Revision-Date: 2025-01-31 09:43-0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ob_workshop_configurator_app.py:43
+#, python-brace-format
+msgid "Configuration complete for {animal}."
+msgstr "{animal} Snowflakeユーザーに対して、設定が無事に完了致しました。"
+
+#: ob_workshop_configurator_app.py:66
+msgid "Workshop Configurator :robot_face:"
+msgstr "ワークショップ設定ツール :robot_face:"
+
+#: ob_workshop_configurator_app.py:68
+msgid "Choose your language :globe_with_meridians:"
+msgstr ":globe_with_meridians: 言語を選択してください"
+
+#: ob_workshop_configurator_app.py:78
+msgid "Your assigned learner name is:"
+msgstr "割り当てられた学習者名は次のとおりです:"
+
+#: ob_workshop_configurator_app.py:81
+msgid ":x: Unable to detect assigned animal name."
+msgstr ":x: Snowflakeユーザー名を検出できませんでした。"
+
+#: ob_workshop_configurator_app.py:85
+msgid "Enter your name:"
+msgstr "ローマ字で氏名を入力してください:"
+
+#: ob_workshop_configurator_app.py:88
+msgid "Enter your email:"
+msgstr "Eメールアドレスを入力してください:"
+
+#: ob_workshop_configurator_app.py:91
+msgid "Submit"
+msgstr "送信"
+
+#: ob_workshop_configurator_app.py:98
+msgid "The system has not been able to detect your assigned animal name."
+msgstr "システムがあなたのSnowflakeユーザー名を検出できませんでした。"
+
+#: ob_workshop_configurator_app.py:100
+msgid "Please enter your name."
+msgstr "氏名を入力してください。"
+
+#: ob_workshop_configurator_app.py:102
+msgid "Please enter your email."
+msgstr "Eメールアドレスを入力してください。"
+
+#: ob_workshop_configurator_app.py:104
+msgid "Please enter a valid email address."
+msgstr "有効なEメールアドレスを入力してください。"
+
+#: ob_workshop_configurator_app.py:109
+msgid "Generating notebooks...Please wait."
+msgstr "ノートブックファイルを生成中です。少しお待ち下さい。"
+
+#: ob_workshop_configurator_app.py:111
+#, python-brace-format
+msgid "Thank you! {result}"
+msgstr "ありがとうございます! {result}"
+
+#: ob_workshop_configurator_app.py:116
+#, python-brace-format
+msgid ""
+"1. Ensure your role {animal}_LEARNER_RL is selected in the web UI (bottom "
+"left)."
+msgstr ""
+"1. SnowsightのWeb画面上（左下）で {animal}_LEARNER_RL ロールが選択されている"
+"ことをご確認ください。"
+
+#: ob_workshop_configurator_app.py:119
+msgid "2. Navigate to Projects > Workspaces in the main menu."
+msgstr ""
+"2. メインメニューで「Projects」>「Workspaces」に移動します。"
+
+#: ob_workshop_configurator_app.py:121
+msgid "3. From the Workspaces drop down menu, select {animal}_LABS."
+msgstr "3. [Workspaces] ドロップダウンメニューから、{animal}_LABS を選択します。"
+
+#: ob_workshop_configurator_app.py:123
+msgid "4. Open **LAB 1** notebook by clicking its name to get started!"
+msgstr "4. **LAB 1** ノートブックファイルをクリックして、演習を始めてください！"
+
+#: ob_workshop_configurator_app.py:127
+#, python-brace-format
+msgid "An unexpected error occurred: {e}"
+msgstr "予期せぬエラーが発生致しました: {e}"

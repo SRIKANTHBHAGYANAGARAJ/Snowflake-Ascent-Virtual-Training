@@ -1,0 +1,103 @@
+# Spanish translations for PACKAGE package.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-06 09:06-0800\n"
+"PO-Revision-Date: 2025-02-06 09:06-0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es_LA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ob_workshop_configurator_app.py:43
+#, python-brace-format
+msgid "Configuration complete for {animal}."
+msgstr "Configuración completa para {animal}."
+
+#: ob_workshop_configurator_app.py:66
+msgid "Workshop Configurator :robot_face:"
+msgstr "Configurador de taller :robot_face:"
+
+#: ob_workshop_configurator_app.py:68
+msgid "Choose your language :globe_with_meridians:"
+msgstr "Elija su idioma :globe_with_meridians:"
+
+#: ob_workshop_configurator_app.py:78
+msgid "Your assigned learner name is:"
+msgstr "Tu nombre de alumno que se le ha asignado es:"
+
+#: ob_workshop_configurator_app.py:81
+msgid ":x: Unable to detect assigned animal name."
+msgstr ":x: No se pudo detectar el nombre de animal asignado."
+
+#: ob_workshop_configurator_app.py:85
+msgid "Enter your name:"
+msgstr "Escribe tu nombre:"
+
+#: ob_workshop_configurator_app.py:88
+msgid "Enter your email:"
+msgstr "Ingrese su correo electrónico:"
+
+#: ob_workshop_configurator_app.py:91
+msgid "Submit"
+msgstr "Enviar "
+
+#: ob_workshop_configurator_app.py:98
+msgid "The system has not been able to detect your assigned animal name."
+msgstr "El sistema no ha podido detectar el nombre de animal asignado."
+
+#: ob_workshop_configurator_app.py:100
+msgid "Please enter your name."
+msgstr "Por favor, ingrese su nombre."
+
+#: ob_workshop_configurator_app.py:102
+msgid "Please enter your email."
+msgstr "Por favor, ingrese su correo electrónico."
+
+#: ob_workshop_configurator_app.py:104
+msgid "Please enter a valid email address."
+msgstr "Por favor, ingrese una dirección de correo electrónico válida."
+
+#: ob_workshop_configurator_app.py:109
+msgid "Generating notebooks...Please wait."
+msgstr "Generando cuadernos... Por favor, espere."
+
+#: ob_workshop_configurator_app.py:111
+#, python-brace-format
+msgid "Thank you! {result}"
+msgstr "¡Gracias! {result}"
+
+#: ob_workshop_configurator_app.py:116
+#, python-brace-format
+msgid ""
+"1. Ensure your role {animal}_LEARNER_RL is selected in the web UI (bottom "
+"left)."
+msgstr ""
+"1. Asegúrate de que tu rol {animal}_LEARNER_RL esté seleccionado en la "
+"interfaz web (parte inferior izquierda)."
+
+#: ob_workshop_configurator_app.py:119
+msgid "2. Navigate to Projects > Workspaces in the main menu."
+msgstr "2. Navegue a Projects > Workspaces en el menú principal."
+
+#: ob_workshop_configurator_app.py:121
+msgid "3. From the Workspaces drop down menu, select {animal}_LABS."
+msgstr "3. En el menú desplegable Workspaces, seleccione {animal}_LABS."
+
+#: ob_workshop_configurator_app.py:123
+msgid "4. Open **LAB 1** notebook by clicking its name to get started!"
+msgstr ""
+"4. Abre el cuaderno **LAB 1** haciendo clic en su nombre para comenzar."
+
+#: ob_workshop_configurator_app.py:127
+#, python-brace-format
+msgid "An unexpected error occurred: {e}"
+msgstr "Se produjo un error inesperado: {e}"

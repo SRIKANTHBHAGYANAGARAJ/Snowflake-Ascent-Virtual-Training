@@ -1,0 +1,9 @@
+
+{
+	"English": { "code" : "en", "enabled" : true, "path" : "/en/"},
+	"Français" : { "code" : "fr", "enabled" : false, "path" : "/locales/fr/"}, 
+	"Español (Latam)" : { "code" : "es-mx", "enabled" : false, "path" : "/locales/es-mx/"},
+	"日本語": { "code" : "ja", "enabled" : true, "path" : "/locales/ja/"},
+	"한국어" : { "code" : "ko", "enabled" : true, "path" : "/locales/ko/"},
+	"中文（简体）" : { "code" : "zh-cn", "enabled" : true, "path" : "/locales/zh-cn/"}
+}

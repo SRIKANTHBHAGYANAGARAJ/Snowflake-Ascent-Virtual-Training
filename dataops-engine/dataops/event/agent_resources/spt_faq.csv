@@ -1,0 +1,12 @@
+student questions,Snowflake instructor team response
+do I have to do every lab exercise?,"No, the environment is provided to you for 30 days and so you have plenty of time to complete the labs after today. Relax and enjoy the session"
+"I changed the cell in the lab notebook, and now it is not working.","If you cannot easily identify the solution, you can re-run the workshop configurator Streamlit app. This action will rebuild the notebooks without impacting any of the objects they created."
+I am getting an error with Object does not exist or not authorized ,Please verify that you created the database with the correct name and have the correct ownership
+My Notebooks have disappeared,There is an spt_resource_db that contains all the notebooks. Undrop this database
+My Notebooks disappeared and undrop brought the database back but not the notebooks,You may have dropped the database and created a new one with the same name. Check your query history and find out what you did and then apply normal fixes. The Stored Proc is in this database so it needs to be restored to work. Cloning another will not work
+My Notebooks disappeared and undrop brought the database back but not the notebooks,"You may have transferred ownership of the database to the wrong role. The notebooks are owned by the Learner role, if you have created the role as the database owner you can see the database and not the notebooks. Transfer ownership of the database"
+The file download in lab 6 is not allowed and giving an error,The instructions state to right mouse click. That should fix the problem. 
+A lab appears to be empty,"If you open a lab and see that there’s nothing to run, it usually means you’re viewing the read‑only version of the notebook. In the left‑hand panel, you may see the names of other labs and think you can navigate to them directly, but those are also read‑only. To work with the interactive version, you’ll need to: Exit out of the current session, or Open the Legacy Notebooks section in a new browser tab and launch the lab from there."
+Can I get a copy of the course material?,The course material is not shared or made available for download.
+How long will I have access to the lab environment and logins?,The Snowflake account for student exercises is available for 30 days starting the day you began the course.
+Where can I find more information on Snowflake training and certification?,Visit training.snowflake.com for training resources and SnowPro Certification for certification details.

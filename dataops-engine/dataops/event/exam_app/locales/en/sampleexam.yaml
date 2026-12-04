@@ -1,0 +1,98 @@
+exam:
+  passingPercent: 0.8
+  timeLimitMinutes: 2
+  maxAttempts: 3
+  questionBanks:
+    - id: colors
+      randomSelectCount: 2
+      items:
+        - id: colors.1
+          prompt: "What color is the sky?"
+          multiselect: false
+          answer: "b"
+          choices:
+            a: "Green"
+            b: "Blue"
+            c: "White"
+            d: "Chartreuse"
+        - id: colors.2
+          prompt: "What color is grass?"
+          multiselect: false
+          answer: "c"
+          choices:
+            a: "Blue"
+            b: "Red"
+            c: "Green"
+            d: "Purple"
+        - id: colors.3
+          prompt: "What colors should you mix to make green?\n\nSelect 2"
+          multiselect: true
+          answer: "b d"
+          choices:
+            a: "Red"
+            b: "Blue"
+            c: "Purple"
+            d: "Yellow"
+
+    - id: math
+      randomSelectCount: 2
+      items:
+        - id: math.1
+          prompt: "Which is a prime number?"
+          multiselect: false
+          answer: "b"
+          choices:
+            a: "4"
+            b: "7"
+            c: "21"
+            d: "466"
+        - id: math.2
+          prompt: "What is 1 + 1?"
+          multiselect: false
+          answer: "a"
+          choices:
+            a: "2"
+            b: "3"
+            c: "11"
+            d: "No one knows"
+        - id: math.3
+          prompt: "Which numbers are odd?\n\nSelect 2"
+          multiselect: true
+          answer: "a c"
+          choices:
+            a: "1"
+            b: "4"
+            c: "25"
+            d: "38"
+
+    - id: food
+      randomSelectCount: 2
+      items:
+        - id: food.1
+          prompt: "What is NOT an ingredient in Mac and Cheese??"
+          multiselect: false
+          answer: "d"
+          choices:
+            a: "Pasta"
+            b: "Milk"
+            c: "Cheese Powder"
+            d: "Wine"
+        - id: food.2
+          prompt: "How do you boil water?"
+          multiselect: false
+          answer: "c"
+          choices:
+            a: "Blow on it"
+            b: "Mix it with whiskey"
+            c: "Heat it on a stove"
+            d: "No one knows"
+        - id: food.3
+          prompt: "What do you use to make pie crust?\n\nSelect 3"
+          multiselect: true
+          answer: "a b d"
+          choices:
+            a: "Flour"
+            b: "Butter"
+            c: "Canned Tuna"
+            d: "Water"
+      

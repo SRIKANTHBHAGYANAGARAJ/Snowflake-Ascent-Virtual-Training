@@ -1,0 +1,95 @@
+# Spanish translations.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-021 09:06-0800\n"
+"POT-Creation-Date: 2026-07-021 09:06-0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: streamlit_app.py:52
+msgid "Start Assessment"
+msgstr "評価を開始する"
+
+#: streamlit_app.py:52
+msgid "First Name"
+msgstr "ファーストネーム"
+
+#: streamlit_app.py:52
+msgid "Middle Name"
+msgstr "ミドルネーム"
+
+#: streamlit_app.py:52
+msgid "Last Name"
+msgstr "苗字"
+
+#: streamlit_app.py:52
+msgid "Email"
+msgstr "Eメール"
+
+#: streamlit_app.py:52
+msgid "Confirm Email"
+msgstr "Eメール確認"
+
+#: streamlit_app.py:52
+msgid "Please provide your name and email."
+msgstr "お名前とメールアドレスをご記入ください。"
+
+#: streamlit_app.py:52
+msgid "Please provide a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: streamlit_app.py
+msgid "Email addresses do not match. Check your email address carefully."
+msgstr "メールアドレスが一致しません。メールアドレスをよく確認してください。"
+
+#: streamlit_app.py
+msgid "Starting exam..."
+msgstr "試験を開始します..."
+
+#: streamlit_app.py
+msgid "Submit"
+msgstr "提出する"
+
+#: streamlit_app.py
+msgid "There was an error reporting your test results."
+msgstr "テスト結果の報告中にエラーが発生しました。"
+
+#: streamlit_app.py
+msgid "Retry"
+msgstr "リトライ"
+
+#: streamlit_app.py
+#, python-brace-format
+msgid "You may attempt this exam {r} more time(s)."
+msgstr "この試験は、あと {r} 回受験することができます。"
+
+#: streamlit_app.py
+msgid "You are no longer allowed to attempt this exam."
+msgstr "この試験を受けることは、もう許可されていません。"
+
+#: streamlit_app.py
+msgid "Are you sure you want to submit your answers. You cannot undo this action."
+msgstr "回答を送信してもよろしいですか？この操作は取り消せません。"
+
+#: streamlit_app.py
+msgid "Submit all answers"
+msgstr "すべての回答を提出してください。"
+
+#: streamlit_app.py
+msgid "Submitting exam..."
+msgstr "試験を提出中..."
+
+#: streamlit_app.py
+#, python-brace-format
+msgid "You have not answered {incomplete_count} question(s). Be sure to provide an answer to all questions, then try again."
+msgstr "{incomplete_count}問の質問に回答していません。すべての質問に回答してから、もう一度お試しください。"

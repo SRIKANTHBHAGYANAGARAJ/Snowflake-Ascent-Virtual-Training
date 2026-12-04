@@ -1,0 +1,21 @@
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    identifier:
+      database: SPT_CERT
+      schema: PUBLIC
+      name: SPT_CERT_EXAM
+    title: SPT_CERT_EXAM
+    query_warehouse: SPT_EXAM_WH
+    compute_pool: SPT_EXAM_POOL
+    run_mode: SpcsOnly
+    execute_as: OWNER
+    main_file: streamlit_app.py
+    artifacts:
+      - pyproject.toml
+      - streamlit_app.py
+      - .streamlit/config.toml
+    sharing:
+      - role: PUBLIC
+        with_grant_option: false
