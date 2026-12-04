@@ -4,7 +4,7 @@ Welcome to my portfolio repository for the **Snowflake Ascent Virtual Training**
 
 ## 🎓 Badge Earned
 <a href="https://achieve.snowflake.com/8c978636-2ac0-4b3a-b566-17dbbc677a64#acc.R1CK4WsX" target="_blank">
-  <img src="badge.jpg" alt="Snowflake Badge" width="250">
+ <img width="600" height="398" alt="badge" src="https://github.com/user-attachments/assets/1441c09d-052a-4ac9-9430-ac46cffd5e6d" />
 </a>
 
 ## 📚 Detailed Lab Breakdown
