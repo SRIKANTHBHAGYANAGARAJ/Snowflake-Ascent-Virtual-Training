@@ -7,7 +7,7 @@ Welcome to my portfolio repository for the **Snowflake Ascent Virtual Training**
  <img width="600" height="398" alt="badge" src="https://github.com/user-attachments/assets/1441c09d-052a-4ac9-9430-ac46cffd5e6d" />
 </a>
 
-## 📚 Detailed Lab Breakdown
+## 📚 Detailed Lab Breakdow
 
 ### Lab 1: Interacting with Snowflake
 **File:** `ob_lab_1_interacting_with_snowflake.ipynb`
